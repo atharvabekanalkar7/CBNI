@@ -1,0 +1,31 @@
+﻿2024-08-13 16:12:23, Info                  DISM   PID=1460 TID=1296 Scratch directory set to 'X:\windows\SystemTemp\'. - CDISMManager::put_ScratchDir
+2024-08-13 16:12:23, Info                  DISM   PID=1460 TID=1296 DismCore.dll version: 10.0.26100.1 - CDISMManager::FinalConstruct
+2024-08-13 16:12:23, Info                  DISM   Initialized Panther logging at T:\CD_Content\SSRD_dism.log
+2024-08-13 16:12:23, Info                  DISM   PID=1460 TID=1296 Successfully loaded the ImageSession at "X:\Windows\System32\Dism" - CDISMManager::LoadLocalImageSession
+2024-08-13 16:12:23, Info                  DISM   Initialized Panther logging at T:\CD_Content\SSRD_dism.log
+2024-08-13 16:12:23, Info                  DISM   DISM Provider Store: PID=1460 TID=1296 Found and Initialized the DISM Logger. - CDISMProviderStore::Internal_InitializeLogger
+2024-08-13 16:12:23, Info                  DISM   Initialized Panther logging at T:\CD_Content\SSRD_dism.log
+2024-08-13 16:12:23, Info                  DISM   DISM Manager: PID=1460 TID=1296 Successfully created the local image session and provider store. - CDISMManager::CreateLocalImageSession
+2024-08-13 16:12:23, Info                  DISM   DISM.EXE: 
+2024-08-13 16:12:23, Info                  DISM   DISM.EXE: <----- Starting Dism.exe session ----->
+2024-08-13 16:12:23, Info                  DISM   DISM.EXE: 
+2024-08-13 16:12:23, Info                  DISM   DISM.EXE: Host machine information: OS Version=10.0.26100, Running architecture=amd64, Number of processors=16
+2024-08-13 16:12:23, Info                  DISM   DISM.EXE: Instance information: Parent process=X:\Windows\System32\cmd.exe, Parent process PID=1680
+2024-08-13 16:12:23, Info                  DISM   DISM.EXE: Dism.exe version: 10.0.26100.1
+2024-08-13 16:12:23, Info                  DISM   DISM.EXE: Executing command line: dism.exe  /mount-wim /wimfile:T:\CD_Content\sources\boot.wim /index:1 /mountdir:C:\mount /logpath:T:\CD_Content\SSRD_dism.log
+[1460.1296] Mounting new image.
+Wim:         [T:\CD_Content\sources\boot.wim]
+Image Index: [1]
+Mount Guid:  [0887c8dc-bcbc-4bdb-ae52-3b804bac25f0]
+Mount Path:  [C:\mount]
+[1460.1296] Wimserv process started for mount guid 0887c8dc-bcbc-4bdb-ae52-3b804bac25f0; PID is 1052
+[1052.2612] Registered log file(s) for mount of wim at T:\CD_Content\sources\boot.wim.
+[1052.2612] Mount complete.
+2024-08-13 16:12:31, Info                  DISM   DISM.EXE: Image session has been closed. Reboot required=no.
+2024-08-13 16:12:31, Info                  DISM   DISM.EXE: 
+2024-08-13 16:12:31, Info                  DISM   DISM.EXE: <----- Ending Dism.exe session ----->
+2024-08-13 16:12:31, Info                  DISM   DISM.EXE: 
+[1052.2612] Received unmount request.
+[1052.2612] Unmount complete.
+[1052.2212] Wimserv exiting per terminate event.
+[1052.2212] Wimserv stopped.

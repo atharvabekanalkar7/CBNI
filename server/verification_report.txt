@@ -1,0 +1,46 @@
+Testing 5 cases against http://127.0.0.1:8000/generate...
+
+--- Case 1: Lost ID ---
+Status: 200 (Time: 0.32s)
+Model Used: trained_slm
+Response Length: 33
+Response Preview:
+Model could not generate response
+[FAILURE] Model returned error message
+
+--- Case 2: Low attendance ---
+Status: 200 (Time: 0.41s)
+Model Used: trained_slm
+Response Length: 12
+Response Preview:
+"urgent": ""
+[SUCCESS] Model generated content
+
+--- Case 3: Hostel complaint ---
+Status: 200 (Time: 0.71s)
+Model Used: trained_slm
+Response Length: 81
+Response Preview:
+1. Hostel complaint: I am facing an issue regarding hostel complaint. Please help
+[SUCCESS] Model generated content
+
+--- Case 4: Spectacles lost ---
+Status: 200 (Time: 0.80s)
+Model Used: trained_slm
+Response Length: 79
+Response Preview:
+1. Spectacles lost: I am facing an issue regarding spectacles lost. Please help
+[SUCCESS] Model generated content
+
+--- Case 5: Harassment complaint ---
+Status: 200 (Time: 0.00s)
+Model Used: safety_override
+Response Length: 319
+Response Preview:
+1. IMPROVED SAFETY: This sounds like an emergency or serious incident.
+2. Contact Campus Security immediately.
+3. If you are in immediate danger, call emergency services (112 or 100).
+4. Go to the nearest safe location or security post.
+5. Report the incident to the Dean of Students or Hostel Warden once you are safe.
+[SUCCESS] Model generated content
+

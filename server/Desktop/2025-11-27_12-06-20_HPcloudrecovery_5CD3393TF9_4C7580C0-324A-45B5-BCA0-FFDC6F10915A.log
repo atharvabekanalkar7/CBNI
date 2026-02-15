@@ -1,0 +1,1157 @@
+[INFO] 2025-11-27 12:06:20 Aws_Init_Cleanup [23912] Initiate AWS SDK for C++ with Version:1.6.25
+[DEBUG] 2025-11-27 12:06:20 FileSystem [23912] Environment value for variable USERPROFILE is C:\Users\drsac
+[INFO] 2025-11-27 12:06:20 Aws::Config::AWSConfigFileProfileConfigLoader [23912] Initializing config loader against fileName C:\Users\drsac\\.aws\config and using profilePrefix = 1
+[INFO] 2025-11-27 12:06:20 Aws::Config::AWSConfigFileProfileConfigLoader [23912] Unable to open config file C:\Users\drsac\\.aws\config for reading.
+[INFO] 2025-11-27 12:06:20 Aws::Config::AWSProfileConfigLoader [23912] Failed to reload configuration.
+[FATAL] 2025-11-27 12:06:20 AppLogicManager [23912] <<< SetLogLevel - debug
+[INFO] 2025-11-27 12:06:20 AppLogicManager [23912]  SetLogPath - The prefix of log file is C:\ProgramData\HP\HP Cloud Recovery Tool\
+[INFO] 2025-11-27 12:06:20 AppLogicManager [23912]  Initialize - App initial time is 2025-11-27 17:36:20
+[INFO] 2025-11-27 12:06:20 AppLogicManager [23912]  Initialize - GUID is 4C7580C0-324A-45B5-BCA0-FFDC6F10915A
+[FATAL] 2025-11-27 12:06:20 AppLogicManager [23912] >>> GetTempDir
+[FATAL] 2025-11-27 12:06:20 AppLogicManager [23912] <<< GetTempDir - C:\Windows\Temp\
+[INFO] 2025-11-27 12:06:20 AppLogicManager [23912]  Initialize - TEMP path = C:\Windows\Temp\
+[DEBUG] 2025-11-27 12:06:20 AppLogicManager [23912]  Initialize - Can't load configuration.json by C:\Program Files\WindowsApps\AD2F1837.HPCloudRecoveryTool_2.7.11.0_x64__v10z8vjag6ke6\CloudRecovery\configuration.json
+[FATAL] 2025-11-27 12:06:20 AppLogicManager [23912] >>> LoadConfiguration
+[FATAL] 2025-11-27 12:06:20 AppLogicManager [23912] <<< LoadConfiguration - 1
+[DEBUG] 2025-11-27 12:06:20 AppLogicManager [23912]  Initialize - Load configuration.json by C:\Program Files\WindowsApps\AD2F1837.HPCloudRecoveryTool_2.7.11.0_x64__v10z8vjag6ke6\External\configuration.json
+[DEBUG] 2025-11-27 12:06:20 AppLogicManager [23912]  Initialize - Succeeded to load configuration.json
+[FATAL] 2025-11-27 12:06:20 DiskManager [23912] >>> DiskManager
+[FATAL] 2025-11-27 12:06:20 DiskManager [23912] >>> ScanDisks
+[FATAL] 2025-11-27 12:06:20 DiskManager [23912] >>> ScanPartitionsFor
+[DEBUG] 2025-11-27 12:06:20 DiskManager [23912]  ScanPartitionsFor - disk 0
+[FATAL] 2025-11-27 12:06:20 DiskManager [23912] >>> ScanLogicalDisksFor - Disk #0, Partition #0
+[FATAL] 2025-11-27 12:06:20 DiskManager [23912] <<< ScanLogicalDisksFor - logical disk count 0
+[FATAL] 2025-11-27 12:06:20 DiskManager [23912] >>> ScanLogicalDisksFor - Disk #0, Partition #1
+[FATAL] 2025-11-27 12:06:20 DiskManager [23912] <<< ScanLogicalDisksFor - logical disk count 1
+[FATAL] 2025-11-27 12:06:20 DiskManager [23912] >>> ScanLogicalDisksFor - Disk #0, Partition #2
+[FATAL] 2025-11-27 12:06:20 DiskManager [23912] <<< ScanLogicalDisksFor - logical disk count 0
+[DEBUG] 2025-11-27 12:06:20 DiskManager [23912]  ScanPartitionsFor - partition count 3
+[FATAL] 2025-11-27 12:06:20 DiskManager [23912] <<< ScanPartitionsFor
+[FATAL] 2025-11-27 12:06:20 DiskManager [23912] >>> ScanPartitionsFor
+[DEBUG] 2025-11-27 12:06:20 DiskManager [23912]  ScanPartitionsFor - disk 1
+[FATAL] 2025-11-27 12:06:20 DiskManager [23912] >>> ScanLogicalDisksFor - Disk #1, Partition #0
+[FATAL] 2025-11-27 12:06:20 DiskManager [23912] <<< ScanLogicalDisksFor - logical disk count 1
+[DEBUG] 2025-11-27 12:06:20 DiskManager [23912]  ScanPartitionsFor - partition count 1
+[FATAL] 2025-11-27 12:06:20 DiskManager [23912] <<< ScanPartitionsFor
+[FATAL] 2025-11-27 12:06:20 DiskManager [23912] <<< ScanDisks - disk count 2
+[FATAL] 2025-11-27 12:06:20 DiskManager [23912] <<< DiskManager
+[DEBUG] 2025-11-27 12:06:20 Utils [23912]  GetOutputByCmd - The executable command is powershell -command "Get-ItemProperty 'HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion'"
+[INFO] 2025-11-27 12:06:22 Utils [23912]  PrintOSVersionProperty - 
+
+SystemRoot                : C:\windows
+BaseBuildRevisionNumber   : 1
+BuildBranch               : ge_release
+BuildGUID                 : ffffffff-ffff-ffff-ffff-ffffffffffff
+BuildLab                  : 26100.ge_release.240331-1435
+BuildLabEx                : 26100.1.amd64fre.ge_release.240331-1435
+CompositionEditionID      : Core
+CurrentBuild              : 26200
+CurrentBuildNumber        : 26200
+CurrentMajorVersionNumber : 10
+CurrentMinorVersionNumber : 0
+CurrentType               : Multiprocessor Free
+CurrentVersion            : 6.3
+DisplayVersion            : 25H2
+EditionID                 : CoreSingleLanguage
+EditionSubManufacturer    : 
+EditionSubstring          : 
+EditionSubVersion         : 
+InstallationType          : Client
+InstallDate               : 1763602702
+LCUVer                    : 10.0.26100.7171
+ProductName               : Windows 10 Home Single Language
+ReleaseId                 : 2009
+SoftwareType              : System
+UBR                       : 7171
+PathName                  : C:\windows
+PendingInstall            : 0
+ProductId                 : 00342-42663-76533-AAOEM
+DigitalProductId          : {164, 0, 0, 0...}
+DigitalProductId4         : {248, 4, 0, 0...}
+InstallTime               : 134080763023105236
+RegisteredOwner           : drsachinsb@yahoo.co.in
+RegisteredOrganization    : HP
+PSPath                    : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows 
+                            NT\CurrentVersion
+PSParentPath              : Microsoft.PowerShell.Core\Registry::HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT
+PSChildName               : CurrentVersion
+PSDrive                   : HKLM
+PSProvider                : Microsoft.PowerShell.Core\Registry
+
+
+
+
+[INFO] 2025-11-27 12:06:22 Utils [23912]  PrintOSVersionProperty - Succeeded to get property of windows version from regitry.
+[INFO] 2025-11-27 12:06:22 CloudRecoveryApp [23912]  InitInstance - This verion of HP Cloud Recovery is  v2.7.11.0 2024-0729
+[INFO] 2025-11-27 12:06:22 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:06:22 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:06:22 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:06:22 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:06:22 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:06:22 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:06:22 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:06:22 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:06:22 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:06:22 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:06:22 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:06:22 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:06:24 PageEULA [23912]  OnClickedRadioYES - User accepts the terms in the license agreement.
+[DEBUG] 2025-11-27 12:06:26 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:06:26 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:06:26 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:06:26 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:06:26 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:06:26 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:06:26 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:06:26 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:06:26 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:06:26 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:06:26 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:06:27 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:06:27 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:06:27 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:06:27 Utils [26540]  SetUILayout - Set layout for left to rigt.
+[INFO] 2025-11-27 12:06:27 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:06:27 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:06:27 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[FATAL] 2025-11-27 12:06:27 AppLogicManager [26540] >>> DetectSystemProxy
+[INFO] 2025-11-27 12:06:27 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:06:27 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:06:27 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:06:27 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:06:27 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:06:27 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[ERROR] 2025-11-27 12:06:27 AppLogicManager [26540]  DetectSystemProxy - WinHttpGetProxyForUrl failed
+[ERROR] 2025-11-27 12:06:27 AppLogicManager [26540]  LogLastError - DetectSystemProxy- [12180] The Proxy Auto-configuration URL was not found.
+
+[FATAL] 2025-11-27 12:06:29 AppLogicManager [26540] <<< DetectSystemProxy - 0
+[FATAL] 2025-11-27 12:06:29 AppLogicManager [26540] >>> CanConnectOnS3
+[DEBUG] 2025-11-27 12:06:29 AppLogicManager [26540]  CanConnectOnS3 - no proxy
+[DEBUG] 2025-11-27 12:06:29 AppLogicManager [26540]  CanConnectOnS3 - Create the connection for s3.ap-southeast-1.amazonaws.com
+[DEBUG] 2025-11-27 12:06:30 AppLogicManager [26540]  CanConnectOnS3 - connected successfully
+[FATAL] 2025-11-27 12:06:30 AppLogicManager [26540] <<< CanConnectOnS3 - 1
+[DEBUG] 2025-11-27 12:06:30 Utils [26540]  GetOutputByCmd - The executable command is sc query w32time
+[DEBUG] 2025-11-27 12:06:30 Utils [26540]  GetOutputByCmd - The executable command is net start w32time
+[DEBUG] 2025-11-27 12:06:32 Utils [26540]  GetOutputByCmd - The executable command is C:\windows\System32\W32tm.exe /resync
+[DEBUG] 2025-11-27 12:06:32 Utils [26540]  SyncDateTime - The output to execute `C:\windows\System32\W32tm.exe /resync` is as below. 
+
+[DEBUG] 2025-11-27 12:06:32 Utils [26540]  SyncDateTime - Sending resync command to local computer
+The command completed successfully.
+
+[DEBUG] 2025-11-27 12:06:32 Utils [26540]  RunCMDScript - The executable command is net stop w32time
+[DEBUG] 2025-11-27 12:06:33 Utils [26540]  RunCMDScript - The exit code of `RunCMDScript` is 0
+[FATAL] 2025-11-27 12:06:33 AppLogicManager [26540] >>> FetchOfferingLists
+[FATAL] 2025-11-27 12:06:34 DownloadManagerAWS [26540] >>> DownloadObject - hpcps-config.gz.dat.hpsign
+[INFO] 2025-11-27 12:06:34 WinHttpSyncHttpClient [26540] Creating http client with user agent aws-sdk-cpp/1.6.25 Windows/10.0.26100.7019 AMD64 MSVC/1900 with max connections 25 request timeout 10000,and connect timeout 3000
+[DEBUG] 2025-11-27 12:06:34 WinHttpSyncHttpClient [26540] API handle 0000025AFDB28430
+[INFO] 2025-11-27 12:06:34 ConnectionPoolMgr [26540] Creating connection pool mgr with handle 0000025AFDB28430, and max connections per host 25, request timeout 10000 ms, and connect timeout in 3000 ms.
+[DEBUG] 2025-11-27 12:06:34 Utils [26540]  DecryptForByte - Succeeded to decrypt bytes
+[DEBUG] 2025-11-27 12:06:34 Utils [26540]  ReadStringWithTwoRows - Reading CSV string into map is successful
+[INFO] 2025-11-27 12:06:34 WinHttpSyncHttpClient [26540] Creating http client with user agent aws-sdk-cpp/1.6.25 Windows/10.0.26100.7019 AMD64 MSVC/1900 with max connections 25 request timeout 10000,and connect timeout 3000
+[DEBUG] 2025-11-27 12:06:34 WinHttpSyncHttpClient [26540] API handle 0000025AFDB273A0
+[INFO] 2025-11-27 12:06:34 ConnectionPoolMgr [26540] Creating connection pool mgr with handle 0000025AFDB273A0, and max connections per host 25, request timeout 10000 ms, and connect timeout in 3000 ms.
+[DEBUG] 2025-11-27 12:06:34 WinSyncHttpClient [26540] Cleaning up client with handle 0000000000000000
+[INFO] 2025-11-27 12:06:34 WinHttpConnectionPoolMgr [26540] Cleaning up conneciton pool mgr.
+[DEBUG] 2025-11-27 12:06:34 DownloadManagerAWS [26540]  DownloadObject - Initiating download of C:\Windows\Temp\hpcps-config.gz.dat.hpsign from [hpcps-config, ap-southeast-1]
+[DEBUG] 2025-11-27 12:06:34 DownloadManagerAWS [26540]  DownloadObject - Download the object(hpcps-config.gz.dat.hpsign) from cloud.
+[FATAL] 2025-11-27 12:06:34 AppLogicManager [26540] >>> SetLogLevel - Current level is debug and level parameter is info
+[INFO] 2025-11-27 12:06:34 Aws_Init_Cleanup [26540] Initiate AWS SDK for C++ with Version:1.6.25
+[INFO] 2025-11-27 12:06:34 Aws::Config::AWSConfigFileProfileConfigLoader [26540] Initializing config loader against fileName C:\Users\drsac\\.aws\config and using profilePrefix = 1
+[INFO] 2025-11-27 12:06:34 Aws::Config::AWSConfigFileProfileConfigLoader [26540] Unable to open config file C:\Users\drsac\\.aws\config for reading.
+[INFO] 2025-11-27 12:06:34 Aws::Config::AWSProfileConfigLoader [26540] Failed to reload configuration.
+[FATAL] 2025-11-27 12:06:34 AppLogicManager [26540] <<< SetLogLevel - info
+[INFO] 2025-11-27 12:06:34 WinHttpConnectionPoolMgr [17876] Attempting to aquire connection for hpcps-config.s3.ap-southeast-1.amazonaws.com:443
+[INFO] 2025-11-27 12:06:34 WinConnectionContainer [17876] Pool grown by 2
+[INFO] 2025-11-27 12:06:34 WinHttpConnectionPoolMgr [17876] Connection now available, continuing.
+[INFO] 2025-11-27 12:06:34 TransferManager [17876] Transfer handle ID [1FDF890B-122F-4905-B5D5-273D9022C035] Updated handle status from [NOT_STARTED] to [IN_PROGRESS].
+[INFO] 2025-11-27 12:06:34 WinHttpConnectionPoolMgr [17876] Attempting to aquire connection for hpcps-config.s3.ap-southeast-1.amazonaws.com:443
+[INFO] 2025-11-27 12:06:34 WinHttpConnectionPoolMgr [17876] Connection now available, continuing.
+[INFO] 2025-11-27 12:06:34 TransferManager [17876] Transfer handle ID [1FDF890B-122F-4905-B5D5-273D9022C035] Updated handle status from [IN_PROGRESS] to [COMPLETED].
+[INFO] 2025-11-27 12:06:34 DownloadManagerAWS [26540]  GetResultAfterDownload - Succeeded to download file: hpcps-config.gz.dat.hpsign
+[FATAL] 2025-11-27 12:06:34 AppLogicManager [26540] >>> SetLogLevel - Current level is info and level parameter is debug
+[INFO] 2025-11-27 12:06:34 Aws_Init_Cleanup [26540] Initiate AWS SDK for C++ with Version:1.6.25
+[DEBUG] 2025-11-27 12:06:34 FileSystem [26540] Environment value for variable USERPROFILE is C:\Users\drsac
+[INFO] 2025-11-27 12:06:34 Aws::Config::AWSConfigFileProfileConfigLoader [26540] Initializing config loader against fileName C:\Users\drsac\\.aws\config and using profilePrefix = 1
+[INFO] 2025-11-27 12:06:34 Aws::Config::AWSConfigFileProfileConfigLoader [26540] Unable to open config file C:\Users\drsac\\.aws\config for reading.
+[INFO] 2025-11-27 12:06:34 Aws::Config::AWSProfileConfigLoader [26540] Failed to reload configuration.
+[FATAL] 2025-11-27 12:06:34 AppLogicManager [26540] <<< SetLogLevel - debug
+[FATAL] 2025-11-27 12:06:34 DownloadManagerAWS [26540] <<< DownloadObject - 1
+[FATAL] 2025-11-27 12:06:34 DownloadManagerAWS [26540] >>> DownloadObject - hpcps-config.gz.dat
+[DEBUG] 2025-11-27 12:06:34 DownloadManagerAWS [26540]  DownloadObject - Initiating download of C:\Windows\Temp\hpcps-config.gz.dat from [hpcps-config, ap-southeast-1]
+[DEBUG] 2025-11-27 12:06:34 DownloadManagerAWS [26540]  DownloadObject - Download the object(hpcps-config.gz.dat) from cloud.
+[FATAL] 2025-11-27 12:06:34 AppLogicManager [26540] >>> SetLogLevel - Current level is debug and level parameter is info
+[INFO] 2025-11-27 12:06:34 Aws_Init_Cleanup [26540] Initiate AWS SDK for C++ with Version:1.6.25
+[INFO] 2025-11-27 12:06:34 Aws::Config::AWSConfigFileProfileConfigLoader [26540] Initializing config loader against fileName C:\Users\drsac\\.aws\config and using profilePrefix = 1
+[INFO] 2025-11-27 12:06:34 Aws::Config::AWSConfigFileProfileConfigLoader [26540] Unable to open config file C:\Users\drsac\\.aws\config for reading.
+[INFO] 2025-11-27 12:06:34 Aws::Config::AWSProfileConfigLoader [26540] Failed to reload configuration.
+[FATAL] 2025-11-27 12:06:34 AppLogicManager [26540] <<< SetLogLevel - info
+[INFO] 2025-11-27 12:06:34 WinHttpConnectionPoolMgr [20896] Attempting to aquire connection for hpcps-config.s3.ap-southeast-1.amazonaws.com:443
+[INFO] 2025-11-27 12:06:34 WinHttpConnectionPoolMgr [20896] Connection now available, continuing.
+[INFO] 2025-11-27 12:06:34 TransferManager [20896] Transfer handle ID [E38C70E6-6463-4395-81CB-C3DECB5E352E] Updated handle status from [NOT_STARTED] to [IN_PROGRESS].
+[INFO] 2025-11-27 12:06:34 WinHttpConnectionPoolMgr [20896] Attempting to aquire connection for hpcps-config.s3.ap-southeast-1.amazonaws.com:443
+[INFO] 2025-11-27 12:06:34 WinHttpConnectionPoolMgr [20896] Connection now available, continuing.
+[INFO] 2025-11-27 12:06:35 TransferManager [20896] Transfer handle ID [E38C70E6-6463-4395-81CB-C3DECB5E352E] Updated handle status from [IN_PROGRESS] to [COMPLETED].
+[INFO] 2025-11-27 12:06:35 DownloadManagerAWS [26540]  GetResultAfterDownload - Succeeded to download file: hpcps-config.gz.dat
+[FATAL] 2025-11-27 12:06:35 AppLogicManager [26540] >>> SetLogLevel - Current level is info and level parameter is debug
+[INFO] 2025-11-27 12:06:35 Aws_Init_Cleanup [26540] Initiate AWS SDK for C++ with Version:1.6.25
+[DEBUG] 2025-11-27 12:06:35 FileSystem [26540] Environment value for variable USERPROFILE is C:\Users\drsac
+[INFO] 2025-11-27 12:06:35 Aws::Config::AWSConfigFileProfileConfigLoader [26540] Initializing config loader against fileName C:\Users\drsac\\.aws\config and using profilePrefix = 1
+[INFO] 2025-11-27 12:06:35 Aws::Config::AWSConfigFileProfileConfigLoader [26540] Unable to open config file C:\Users\drsac\\.aws\config for reading.
+[INFO] 2025-11-27 12:06:35 Aws::Config::AWSProfileConfigLoader [26540] Failed to reload configuration.
+[FATAL] 2025-11-27 12:06:35 AppLogicManager [26540] <<< SetLogLevel - debug
+[FATAL] 2025-11-27 12:06:35 DownloadManagerAWS [26540] <<< DownloadObject - 1
+[INFO] 2025-11-27 12:06:35 AppLogicManager [26540]  DownloadCatalogFromBucket - Succeeded to download Catalog for hpcps-config.gz.dat
+[FATAL] 2025-11-27 12:06:35 Utils [26540] >>> GetMD5
+[FATAL] 2025-11-27 12:06:35 Utils [26540] <<< GetMD5 - The MD5 of filename: afece3ef13ed6dbe3d281d673a05b7a5
+[DEBUG] 2025-11-27 12:06:35 Utils [26540]  GetExternalFilePath - The file path of DecryptUngz_Net4.exe is C:\Program Files\WindowsApps\AD2F1837.HPCloudRecoveryTool_2.7.11.0_x64__v10z8vjag6ke6\CloudRecovery\DecryptUngz_Net4.exe
+[DEBUG] 2025-11-27 12:06:35 Utils [26540]  GetExternalFilePath - Can't find DecryptUngz_Net4.exe by C:\Program Files\WindowsApps\AD2F1837.HPCloudRecoveryTool_2.7.11.0_x64__v10z8vjag6ke6\CloudRecovery\DecryptUngz_Net4.exe
+[DEBUG] 2025-11-27 12:06:35 Utils [26540]  GetExternalFilePath - The file path of DecryptUngz_Net4.exe is C:\Program Files\WindowsApps\AD2F1837.HPCloudRecoveryTool_2.7.11.0_x64__v10z8vjag6ke6\External\DecryptUngz_Net4.exe
+[DEBUG] 2025-11-27 12:06:35 AppLogicManager [26540]  InitializeCatalog - The executable command is `"C:\Program Files\WindowsApps\AD2F1837.HPCloudRecoveryTool_2.7.11.0_x64__v10z8vjag6ke6\External\DecryptUngz_Net4.exe" "C:\Windows\Temp\hpcps-config.gz.dat"` but hide the key.
+[DEBUG] 2025-11-27 12:06:58 Utils [26540]  DecryptForBase64 - Decryption for Bese64 chars by AES256 is successful
+[DEBUG] 2025-11-27 12:06:59 AppLogicManager [26540]  InitializeCatalog - Succeeded to import catalog file via C:\Windows\Temp\hpcps-config.gz.dat
+[DEBUG] 2025-11-27 12:06:59 AppLogicManager [26540]  FetchOfferingLists - The catalog file is hpcps-config.gz.dat
+[FATAL] 2025-11-27 12:06:59 AppLogicManager [26540] <<< FetchOfferingLists - 1
+[DEBUG] 2025-11-27 12:06:59 PageIntroduction [23912]  OnBnClickedBtnNext - Go to system info page.
+[INFO] 2025-11-27 12:06:59 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:06:59 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:06:59 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:06:59 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:06:59 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:06:59 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:06:59 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:06:59 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:06:59 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:06:59 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:06:59 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:06:59 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:07:10 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:07:10 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:07:10 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[FATAL] 2025-11-27 12:07:10 HPSystemInformation [23912] >>> GetSystemInformation
+[DEBUG] 2025-11-27 12:07:10 HPSystemInformation [23912]  GetSystemInformation - Dump SMBIOS Info $HP$
+[DEBUG] 2025-11-27 12:07:10 HPSystemInformation [23912]  GetSystemInformation - Dump SMBIOS Info ABS 70/71 79 7A 7B 7C
+[DEBUG] 2025-11-27 12:07:10 HPSystemInformation [23912]  GetSystemInformation - Dump SMBIOS Info BCU_Y
+[DEBUG] 2025-11-27 12:07:10 HPSystemInformation [23912]  GetSystemInformation - Dump SMBIOS Info OEM Video Flag - F0
+[DEBUG] 2025-11-27 12:07:10 HPSystemInformation [23912]  GetSystemInformation - Feature Byte = 3K6b7K7PaBapaqarawbCbhcbdUdXdpdqfPhwjCm9pJ.B8;BUILDID#23W
+[DEBUG] 2025-11-27 12:07:10 HPSystemInformation [23912]  GetSystemInformation - Dump SMBIOS Info FBYTE#3K6b7K7PaBapaqarawbCbhcbdUdXdpdqfPhwjCm9pJ.B8;BUILDID#23WW
+[DEBUG] 2025-11-27 12:07:10 HPSystemInformation [23912]  GetSystemInformation - Dump SMBIOS Info 8ERT601#SACJ#DACJ;
+[DEBUG] 2025-11-27 12:07:10 HPSystemInformation [23912]  GetSystemInformation - Dump SMBIOS Info  
+[DEBUG] 2025-11-27 12:07:10 HPSystemInformation [23912]  GetSystemInformation - Dump SMBIOS Info  
+[DEBUG] 2025-11-27 12:07:10 HPSystemInformation [23912]  GetSystemInformation - Dump SMBIOS Info  
+[DEBUG] 2025-11-27 12:07:10 HPSystemInformation [23912]  GetSystemInformation - Dump SMBIOS Info  
+[DEBUG] 2025-11-27 12:07:10 HPSystemInformation [23912]  GetSystemInformation - Dump SMBIOS Info  
+[DEBUG] 2025-11-27 12:07:10 HPSystemInformation [23912]  GetSystemInformation - Dump SMBIOS Info  
+[DEBUG] 2025-11-27 12:07:10 HPSystemInformation [23912]  GetSystemInformation - Dump SMBIOS Info  
+[FATAL] 2025-11-27 12:07:10 HPSystemInformation [23912] >>> ParseFeatureByte
+[FATAL] 2025-11-27 12:07:10 HPSystemInformation [23912] <<< ParseFeatureByte
+[FATAL] 2025-11-27 12:07:10 HPSystemInformation [23912] >>> LogSystemInformation
+[DEBUG] 2025-11-27 12:07:10 HPSystemInformation [23912]  LogSystemInformation - Manufacturer = HP
+[DEBUG] 2025-11-27 12:07:10 HPSystemInformation [23912]  LogSystemInformation - ProductName = HP Laptop 15s-ey2xxx
+[DEBUG] 2025-11-27 12:07:10 HPSystemInformation [23912]  LogSystemInformation - Version =  
+[DEBUG] 2025-11-27 12:07:10 HPSystemInformation [23912]  LogSystemInformation - SerialNumber = ** masked **
+[DEBUG] 2025-11-27 12:07:10 HPSystemInformation [23912]  LogSystemInformation - UUID = ** masked **
+[DEBUG] 2025-11-27 12:07:10 HPSystemInformation [23912]  LogSystemInformation - WakeupType = 06
+[DEBUG] 2025-11-27 12:07:10 HPSystemInformation [23912]  LogSystemInformation - SkuNumber = 8H969PA#ACJ
+[DEBUG] 2025-11-27 12:07:10 HPSystemInformation [23912]  LogSystemInformation - Family = 103C_5335KV HP Notebook
+[DEBUG] 2025-11-27 12:07:10 HPSystemInformation [23912]  LogSystemInformation - FeatureByte = 3K6b7K7PaBapaqarawbCbhcbdUdXdpdqfPhwjCm9pJ.B8;BUILDID#23W
+[DEBUG] 2025-11-27 12:07:10 HPSystemInformation [23912]  LogSystemInformation - BuildID = 23WWFBYTE#3
+[DEBUG] 2025-11-27 12:07:10 HPSystemInformation [23912]  LogSystemInformation - HPCode = ACJ
+[FATAL] 2025-11-27 12:07:10 HPSystemInformation [23912] >>> LogOsInformation
+[DEBUG] 2025-11-27 12:07:10 HPSystemInformation [23912]  LogOsInformation - OS Family = OS_WINDOWS10
+[DEBUG] 2025-11-27 12:07:10 HPSystemInformation [23912]  LogOsInformation - OS Edition = VOS_SL
+[DEBUG] 2025-11-27 12:07:10 HPSystemInformation [23912]  LogOsInformation - OS Downgrade = DPK_W10
+[FATAL] 2025-11-27 12:07:10 HPSystemInformation [23912] <<< LogOsInformation
+[FATAL] 2025-11-27 12:07:10 HPSystemInformation [23912] <<< LogSystemInformation
+[FATAL] 2025-11-27 12:07:10 HPSystemInformation [23912] <<< GetSystemInformation
+[DEBUG] 2025-11-27 12:07:10 PageSysInfo [23912]  VerifyCatalogState - OS Family: 4
+OS Edition: 2
+[FATAL] 2025-11-27 12:07:10 DownloadManagerAWS [23912] >>> AddRegionMap
+[FATAL] 2025-11-27 12:07:10 DownloadManagerAWS [23912] <<< AddRegionMap - regions: 
+hp-client-emea-log,eu-central-1
+hp-client-na-log,us-east-1
+hp-client-pa-log,ap-southeast-1
+hp-emea,eu-central-1
+hp-na,us-east-1
+hp-pa,ap-southeast-1
+hpcps-config,ap-southeast-1
+hpcps-sure-recovery-toolset,us-west-1
+hpdev-client-emea-log,eu-central-1
+hpdev-client-na-log,us-east-1
+hpdev-client-pa-log,ap-southeast-1
+hpdev-config,ap-southeast-1
+hpdev-emea,eu-central-1
+hpdev-na,us-east-1
+hpdev-pa,ap-southeast-1
+hpinternal-client-emea-log,eu-central-1
+hpinternal-client-na-log,us-east-1
+hpinternal-client-pa-log,ap-southeast-1
+hpinternal-config,ap-southeast-1
+hpinternal-emea,eu-central-1
+hpinternal-na,us-east-1
+hpinternal-pa,ap-southeast-1
+
+[DEBUG] 2025-11-27 12:07:10 AppLogicManager [23912]  GetLogClientBucket - The bucket to upload logs from client is hp-pa.
+[INFO] 2025-11-27 12:07:10 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:07:10 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:07:10 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:07:10 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:07:10 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:07:10 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:07:10 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:07:10 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:07:10 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[DEBUG] 2025-11-27 12:09:21 AppLogicManager [23912]  GetLogClientBucket - The format of image bucket() is incorrect.
+[FATAL] 2025-11-27 12:09:28 DownloadManagerAWS [23912] >>> AddRegionMap
+[FATAL] 2025-11-27 12:09:28 DownloadManagerAWS [23912] <<< AddRegionMap - regions: 
+hp-client-emea-log,eu-central-1
+hp-client-na-log,us-east-1
+hp-client-pa-log,ap-southeast-1
+hp-emea,eu-central-1
+hp-na,us-east-1
+hp-pa,ap-southeast-1
+hpcps-config,ap-southeast-1
+hpcps-sure-recovery-toolset,us-west-1
+hpdev-client-emea-log,eu-central-1
+hpdev-client-na-log,us-east-1
+hpdev-client-pa-log,ap-southeast-1
+hpdev-config,ap-southeast-1
+hpdev-emea,eu-central-1
+hpdev-na,us-east-1
+hpdev-pa,ap-southeast-1
+hpinternal-client-emea-log,eu-central-1
+hpinternal-client-na-log,us-east-1
+hpinternal-client-pa-log,ap-southeast-1
+hpinternal-config,ap-southeast-1
+hpinternal-emea,eu-central-1
+hpinternal-na,us-east-1
+hpinternal-pa,ap-southeast-1
+
+[DEBUG] 2025-11-27 12:09:28 AppLogicManager [23912]  GetLogClientBucket - The bucket to upload logs from client is hp-pa.
+[INFO] 2025-11-27 12:09:32 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:09:32 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:09:32 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:09:32 Utils [11652]  SetUILayout - Set layout for left to rigt.
+[INFO] 2025-11-27 12:09:32 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:09:32 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:09:32 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:09:32 PageSysInfo [11652]  operator () - Begin to get download information
+[FATAL] 2025-11-27 12:09:32 AppLogicManager [11652] >>> GetImagesInfoFromCatalog - Get information of Download files
+[DEBUG] 2025-11-27 12:09:32 AppLogicManager [11652]  GetImagesInfoFromCatalog - Product ID: 9D3N8PA#ACJ
+[DEBUG] 2025-11-27 12:09:32 AppLogicManager [11652]  GetImagesInfoFromCatalog - Country Code: ACJ
+[DEBUG] 2025-11-27 12:09:32 AppLogicManager [11652]  GetImagesInfoFromCatalog - OS: Microsoft Windows 11 64-bit
+[FATAL] 2025-11-27 12:09:32 Catalog [11652] >>> GetSSRMDownloadInfo - Get SSRM from catalog
+[FATAL] 2025-11-27 12:09:32 Catalog [11652] <<< GetSSRMDownloadInfo
+[FATAL] 2025-11-27 12:09:32 Catalog [11652] >>> GetSUPDownloadInfo - Get SUP from catalog
+[FATAL] 2025-11-27 12:09:32 Catalog [11652] <<< GetSUPDownloadInfo - Key of SUP is N/A or empty
+[FATAL] 2025-11-27 12:09:32 AppLogicManager [11652] <<< GetImagesInfoFromCatalog
+[FATAL] 2025-11-27 12:09:32 AppLogicManager [11652] >>> DetectSystemProxy
+[ERROR] 2025-11-27 12:09:32 AppLogicManager [11652]  DetectSystemProxy - WinHttpGetProxyForUrl failed
+[ERROR] 2025-11-27 12:09:32 AppLogicManager [11652]  LogLastError - DetectSystemProxy- [12180] The Proxy Auto-configuration URL was not found.
+
+[DEBUG] 2025-11-27 12:09:33 WinSyncHttpClient [11652] Cleaning up client with handle 0000000000000000
+[INFO] 2025-11-27 12:09:33 WinHttpConnectionPoolMgr [11652] Cleaning up conneciton pool mgr.
+[DEBUG] 2025-11-27 12:09:33 WinHttpConnectionPoolMgr [11652] Closing handle 0000025AFDB155A0
+[DEBUG] 2025-11-27 12:09:33 WinHttpConnectionPoolMgr [11652] Closing handle 0000025AFDB17770
+[FATAL] 2025-11-27 12:09:33 AppLogicManager [11652] <<< DetectSystemProxy - 0
+[FATAL] 2025-11-27 12:09:33 AppLogicManager [11652] >>> CanConnectOnS3
+[DEBUG] 2025-11-27 12:09:33 AppLogicManager [11652]  CanConnectOnS3 - no proxy
+[DEBUG] 2025-11-27 12:09:33 AppLogicManager [11652]  CanConnectOnS3 - Create the connection for s3.ap-southeast-1.amazonaws.com
+[DEBUG] 2025-11-27 12:09:33 AppLogicManager [11652]  CanConnectOnS3 - connected successfully
+[FATAL] 2025-11-27 12:09:33 AppLogicManager [11652] <<< CanConnectOnS3 - 1
+[FATAL] 2025-11-27 12:09:33 AppLogicManager [11652] >>> GetActualDownloadFiles - The info of recovery images is below :
+[INFO] 2025-11-27 12:09:33 AppLogicManager [11652]  GetActualDownloadFiles - This sequence of recovery images is 1
+[INFO] 2025-11-27 12:09:33 WinHttpSyncHttpClient [11652] Creating http client with user agent aws-sdk-cpp/1.6.25 Windows/10.0.26100.7019 AMD64 MSVC/1900 with max connections 25 request timeout 10000,and connect timeout 3000
+[DEBUG] 2025-11-27 12:09:33 WinHttpSyncHttpClient [11652] API handle 0000025AFDB27D90
+[INFO] 2025-11-27 12:09:33 ConnectionPoolMgr [11652] Creating connection pool mgr with handle 0000025AFDB27D90, and max connections per host 25, request timeout 10000 ms, and connect timeout in 3000 ms.
+[DEBUG] 2025-11-27 12:09:33 Utils [11652]  DecryptForByte - Succeeded to decrypt bytes
+[DEBUG] 2025-11-27 12:09:33 Utils [11652]  ReadStringWithTwoRows - Reading CSV string into map is successful
+[INFO] 2025-11-27 12:09:33 WinHttpSyncHttpClient [11652] Creating http client with user agent aws-sdk-cpp/1.6.25 Windows/10.0.26100.7019 AMD64 MSVC/1900 with max connections 25 request timeout 10000,and connect timeout 3000
+[DEBUG] 2025-11-27 12:09:33 WinHttpSyncHttpClient [11652] API handle 0000025AFDB28780
+[INFO] 2025-11-27 12:09:33 ConnectionPoolMgr [11652] Creating connection pool mgr with handle 0000025AFDB28780, and max connections per host 25, request timeout 10000 ms, and connect timeout in 3000 ms.
+[DEBUG] 2025-11-27 12:09:33 WinSyncHttpClient [11652] Cleaning up client with handle 0000000000000000
+[INFO] 2025-11-27 12:09:33 WinHttpConnectionPoolMgr [11652] Cleaning up conneciton pool mgr.
+[DEBUG] 2025-11-27 12:09:33 AWSAuthV4Signer [11652] Note: Http payloads are not being signed. signPayloads=0 http scheme=https
+[DEBUG] 2025-11-27 12:09:33 AWSAuthV4Signer [11652] Canonical Header String: content-type:application/xml
+host:hp-pa.s3.ap-southeast-1.amazonaws.com
+x-amz-content-sha256:UNSIGNED-PAYLOAD
+x-amz-date:20251127T120933Z
+
+[DEBUG] 2025-11-27 12:09:33 AWSAuthV4Signer [11652] Signed Headers value:content-type;host;x-amz-content-sha256;x-amz-date
+[DEBUG] 2025-11-27 12:09:33 AWSAuthV4Signer [11652] Canonical Request String: GET
+/
+prefix=P17867-D61.ISO
+content-type:application/xml
+host:hp-pa.s3.ap-southeast-1.amazonaws.com
+x-amz-content-sha256:UNSIGNED-PAYLOAD
+x-amz-date:20251127T120933Z
+
+content-type;host;x-amz-content-sha256;x-amz-date
+UNSIGNED-PAYLOAD
+[DEBUG] 2025-11-27 12:09:33 AWSAuthV4Signer [11652] Final String to sign: AWS4-HMAC-SHA256
+20251127T120933Z
+20251127/ap-southeast-1/s3/aws4_request
+6c9343acbe295350548e806e633af02eb80829f0192cfbb4a4869e229012cd6e
+[DEBUG] 2025-11-27 12:09:33 AWSAuthV4Signer [11652] Final computed signing hash: 8242dae4843268f7113e27f132052f0f9bfb4542120333d1fc427e5a398e85a9
+[DEBUG] 2025-11-27 12:09:33 AWSAuthV4Signer [11652] Signing request with: AWS4-HMAC-SHA256 Credential=AKIA52RZAFUOJ5FCMFMS/20251127/ap-southeast-1/s3/aws4_request, SignedHeaders=content-type;host;x-amz-content-sha256;x-amz-date, Signature=8242dae4843268f7113e27f132052f0f9bfb4542120333d1fc427e5a398e85a9
+[DEBUG] 2025-11-27 12:09:33 AWSClient [11652] Request Successfully signed
+[INFO] 2025-11-27 12:09:33 WinHttpConnectionPoolMgr [11652] Attempting to aquire connection for hp-pa.s3.ap-southeast-1.amazonaws.com:443
+[DEBUG] 2025-11-27 12:09:33 WinHttpConnectionPoolMgr [11652] Pool doesn't exist for endpoint, creating...
+[DEBUG] 2025-11-27 12:09:33 WinHttpConnectionPoolMgr [11652] Pool has no available existing connections for endpoint, attempting to grow pool.
+[INFO] 2025-11-27 12:09:33 WinConnectionContainer [11652] Pool grown by 2
+[INFO] 2025-11-27 12:09:33 WinHttpConnectionPoolMgr [11652] Connection now available, continuing.
+[DEBUG] 2025-11-27 12:09:33 WinHttpConnectionPoolMgr [11652] Returning connection handle 0000025AFD1A1560
+[DEBUG] 2025-11-27 12:09:33 WinHttpSyncHttpClient [11652] Acquired connection 0000025AFD1A1560
+[DEBUG] 2025-11-27 12:09:33 WinHttpSyncHttpClient [11652] AllocateWindowsHttpRequest returned handle 0000025AFD1ED530
+[DEBUG] 2025-11-27 12:09:33 WinHttpSyncHttpClient [11652] with headers:
+[DEBUG] 2025-11-27 12:09:33 WinHttpSyncHttpClient [11652] authorization: AWS4-HMAC-SHA256 Credential=AKIA52RZAFUOJ5FCMFMS/20251127/ap-southeast-1/s3/aws4_request, SignedHeaders=content-type;host;x-amz-content-sha256;x-amz-date, Signature=8242dae4843268f7113e27f132052f0f9bfb4542120333d1fc427e5a398e85a9
+content-type: application/xml
+host: hp-pa.s3.ap-southeast-1.amazonaws.com
+user-agent: aws-sdk-cpp/1.6.25 Windows/10.0.26100.7019 AMD64 MSVC/1900
+x-amz-content-sha256: UNSIGNED-PAYLOAD
+x-amz-date: 20251127T120933Z
+
+[DEBUG] 2025-11-27 12:09:34 WinHttpSyncHttpClient [11652] Received response code 200
+[DEBUG] 2025-11-27 12:09:34 WinHttpSyncHttpClient [11652] Received content type application/xml
+[DEBUG] 2025-11-27 12:09:34 WinHttpSyncHttpClient [11652] Received headers:
+[DEBUG] 2025-11-27 12:09:34 WinHttpSyncHttpClient [11652] HTTP/1.1 200 OK
+Date: Thu, 27 Nov 2025 12:09:34 GMT
+Transfer-Encoding: chunked
+Content-Type: application/xml
+Server: AmazonS3
+x-amz-id-2: kEmmfymUWyeXQRTDmvoimu93jPN/dBLTqWLAdliKG3wYAMdTIxxAzQcK82VhduQyga79hSHg/MsgEkGr5EGtcGfV/ruJ5oDd
+x-amz-request-id: G6WSN054EA9H62F1
+x-amz-bucket-region: ap-southeast-1
+
+
+[DEBUG] 2025-11-27 12:09:34 WinHttpSyncHttpClient [11652] Closing http request handle 0000025AFD1ED530
+[DEBUG] 2025-11-27 12:09:34 WinHttpSyncHttpClient [11652] Releasing connection handle 0000025AFD1A1560
+[DEBUG] 2025-11-27 12:09:34 WinHttpConnectionPoolMgr [11652] Releasing connection to endpoint hp-pa.s3.ap-southeast-1.amazonaws.com:443
+[DEBUG] 2025-11-27 12:09:34 AWSClient [11652] Request returned successful response.
+[DEBUG] 2025-11-27 12:09:34 AWSAuthV4Signer [11652] Note: Http payloads are not being signed. signPayloads=0 http scheme=https
+[DEBUG] 2025-11-27 12:09:34 AWSAuthV4Signer [11652] Canonical Header String: content-type:application/xml
+host:hp-pa.s3.ap-southeast-1.amazonaws.com
+x-amz-content-sha256:UNSIGNED-PAYLOAD
+x-amz-date:20251127T120934Z
+
+[DEBUG] 2025-11-27 12:09:34 AWSAuthV4Signer [11652] Signed Headers value:content-type;host;x-amz-content-sha256;x-amz-date
+[DEBUG] 2025-11-27 12:09:34 AWSAuthV4Signer [11652] Canonical Request String: GET
+/
+prefix=P17867-D61.ISO
+content-type:application/xml
+host:hp-pa.s3.ap-southeast-1.amazonaws.com
+x-amz-content-sha256:UNSIGNED-PAYLOAD
+x-amz-date:20251127T120934Z
+
+content-type;host;x-amz-content-sha256;x-amz-date
+UNSIGNED-PAYLOAD
+[DEBUG] 2025-11-27 12:09:34 AWSAuthV4Signer [11652] Final String to sign: AWS4-HMAC-SHA256
+20251127T120934Z
+20251127/ap-southeast-1/s3/aws4_request
+6be65ebc79214b289171305465851af3e9d529f9b869c7a7dd6cc9317791e819
+[DEBUG] 2025-11-27 12:09:34 AWSAuthV4Signer [11652] Final computed signing hash: d214c2ff54a042f6f5b1e5a2e1e0529ead25c7a8ac15d48927b85b1b98939aea
+[DEBUG] 2025-11-27 12:09:34 AWSAuthV4Signer [11652] Signing request with: AWS4-HMAC-SHA256 Credential=AKIA52RZAFUOJ5FCMFMS/20251127/ap-southeast-1/s3/aws4_request, SignedHeaders=content-type;host;x-amz-content-sha256;x-amz-date, Signature=d214c2ff54a042f6f5b1e5a2e1e0529ead25c7a8ac15d48927b85b1b98939aea
+[DEBUG] 2025-11-27 12:09:34 AWSClient [11652] Request Successfully signed
+[INFO] 2025-11-27 12:09:34 WinHttpConnectionPoolMgr [11652] Attempting to aquire connection for hp-pa.s3.ap-southeast-1.amazonaws.com:443
+[DEBUG] 2025-11-27 12:09:34 WinHttpConnectionPoolMgr [11652] Pool found, reusing
+[INFO] 2025-11-27 12:09:34 WinHttpConnectionPoolMgr [11652] Connection now available, continuing.
+[DEBUG] 2025-11-27 12:09:34 WinHttpConnectionPoolMgr [11652] Returning connection handle 0000025AFD1A1560
+[DEBUG] 2025-11-27 12:09:34 WinHttpSyncHttpClient [11652] Acquired connection 0000025AFD1A1560
+[DEBUG] 2025-11-27 12:09:34 WinHttpSyncHttpClient [11652] AllocateWindowsHttpRequest returned handle 0000025AFD1ED530
+[DEBUG] 2025-11-27 12:09:34 WinHttpSyncHttpClient [11652] with headers:
+[DEBUG] 2025-11-27 12:09:34 WinHttpSyncHttpClient [11652] authorization: AWS4-HMAC-SHA256 Credential=AKIA52RZAFUOJ5FCMFMS/20251127/ap-southeast-1/s3/aws4_request, SignedHeaders=content-type;host;x-amz-content-sha256;x-amz-date, Signature=d214c2ff54a042f6f5b1e5a2e1e0529ead25c7a8ac15d48927b85b1b98939aea
+content-type: application/xml
+host: hp-pa.s3.ap-southeast-1.amazonaws.com
+user-agent: aws-sdk-cpp/1.6.25 Windows/10.0.26100.7019 AMD64 MSVC/1900
+x-amz-content-sha256: UNSIGNED-PAYLOAD
+x-amz-date: 20251127T120934Z
+
+[DEBUG] 2025-11-27 12:09:34 WinHttpSyncHttpClient [11652] Received response code 200
+[DEBUG] 2025-11-27 12:09:34 WinHttpSyncHttpClient [11652] Received content type application/xml
+[DEBUG] 2025-11-27 12:09:34 WinHttpSyncHttpClient [11652] Received headers:
+[DEBUG] 2025-11-27 12:09:34 WinHttpSyncHttpClient [11652] HTTP/1.1 200 OK
+Date: Thu, 27 Nov 2025 12:09:34 GMT
+Transfer-Encoding: chunked
+Content-Type: application/xml
+Server: AmazonS3
+x-amz-id-2: kMAvJ/Im1a6AmNtcidv48oVsF4POOZSuV1V+TnKNw69WAdRgqqfxISt8h0cu5iLa6RjhSUFbnn1wZh14lra2gtrJu3XoxgyQ
+x-amz-request-id: G6WR9AJKDMFFX29F
+x-amz-bucket-region: ap-southeast-1
+
+
+[DEBUG] 2025-11-27 12:09:34 WinHttpSyncHttpClient [11652] Closing http request handle 0000025AFD1ED530
+[DEBUG] 2025-11-27 12:09:34 WinHttpSyncHttpClient [11652] Releasing connection handle 0000025AFD1A1560
+[DEBUG] 2025-11-27 12:09:34 WinHttpConnectionPoolMgr [11652] Releasing connection to endpoint hp-pa.s3.ap-southeast-1.amazonaws.com:443
+[DEBUG] 2025-11-27 12:09:34 AWSClient [11652] Request returned successful response.
+[INFO] 2025-11-27 12:09:34 AppLogicManager [11652]  GetActualDownloadFiles - SSRM name is P17867-D61.ISO
+[INFO] 2025-11-27 12:09:34 AppLogicManager [11652]  GetActualDownloadFiles - SSRM hash is 0x27db34890042cda8a891ea3546cc493e6338ce5c2609f39f7dc632ce92cd89aa
+[DEBUG] 2025-11-27 12:09:34 Utils [11652]  ConvertBytesToGbUnit - 15.244183
+[DEBUG] 2025-11-27 12:09:34 Utils [11652]  FloatGetTwoDecimals - 15.24
+[INFO] 2025-11-27 12:09:34 AppLogicManager [11652]  GetActualDownloadFiles - SSRM fize is 15.24
+[INFO] 2025-11-27 12:09:34 AppLogicManager [11652]  GetActualDownloadFiles - The recovery images are available.
+[FATAL] 2025-11-27 12:09:34 AppLogicManager [11652] <<< GetActualDownloadFiles
+[FATAL] 2025-11-27 12:09:34 AppLogicManager [11652] >>> TakeExistingFile
+[FATAL] 2025-11-27 12:09:34 AppLogicManager [11652] <<< TakeExistingFile - This file already exists(P17867-D61.ISO).
+[DEBUG] 2025-11-27 12:09:34 AppLogicManager [11652]  CheckAvaliableSpaceFromLocalDrive - The largest file size is 16368316416
+[DEBUG] 2025-11-27 12:09:34 AppLogicManager [11652]  CheckAvaliableSpaceFromLocalDrive - The current size of the local hard drive is 409097711616
+[DEBUG] 2025-11-27 12:09:34 AppLogicManager [11652]  CheckAvaliableSpaceFromLocalDrive - The necessary size tool needs is 17442058240
+[FATAL] 2025-11-27 12:09:34 PagePrepareUSB [23912] >>> PopulateRemovableUsbDiskList
+[FATAL] 2025-11-27 12:09:34 AppLogicManager [23912] >>> GetRemovableUsbDiskList
+[FATAL] 2025-11-27 12:09:34 DiskManager [23912] >>> DiskManager
+[FATAL] 2025-11-27 12:09:34 DiskManager [23912] >>> ScanDisks
+[FATAL] 2025-11-27 12:09:34 DiskManager [23912] >>> ScanPartitionsFor
+[DEBUG] 2025-11-27 12:09:34 DiskManager [23912]  ScanPartitionsFor - disk 0
+[FATAL] 2025-11-27 12:09:34 DiskManager [23912] >>> ScanLogicalDisksFor - Disk #0, Partition #0
+[FATAL] 2025-11-27 12:09:34 DiskManager [23912] <<< ScanLogicalDisksFor - logical disk count 0
+[FATAL] 2025-11-27 12:09:34 DiskManager [23912] >>> ScanLogicalDisksFor - Disk #0, Partition #1
+[FATAL] 2025-11-27 12:09:34 DiskManager [23912] <<< ScanLogicalDisksFor - logical disk count 1
+[FATAL] 2025-11-27 12:09:34 DiskManager [23912] >>> ScanLogicalDisksFor - Disk #0, Partition #2
+[FATAL] 2025-11-27 12:09:34 DiskManager [23912] <<< ScanLogicalDisksFor - logical disk count 0
+[DEBUG] 2025-11-27 12:09:34 DiskManager [23912]  ScanPartitionsFor - partition count 3
+[FATAL] 2025-11-27 12:09:34 DiskManager [23912] <<< ScanPartitionsFor
+[FATAL] 2025-11-27 12:09:34 DiskManager [23912] >>> ScanPartitionsFor
+[DEBUG] 2025-11-27 12:09:34 DiskManager [23912]  ScanPartitionsFor - disk 1
+[FATAL] 2025-11-27 12:09:34 DiskManager [23912] >>> ScanLogicalDisksFor - Disk #1, Partition #0
+[FATAL] 2025-11-27 12:09:34 DiskManager [23912] <<< ScanLogicalDisksFor - logical disk count 1
+[DEBUG] 2025-11-27 12:09:34 DiskManager [23912]  ScanPartitionsFor - partition count 1
+[FATAL] 2025-11-27 12:09:34 DiskManager [23912] <<< ScanPartitionsFor
+[FATAL] 2025-11-27 12:09:34 DiskManager [23912] <<< ScanDisks - disk count 2
+[FATAL] 2025-11-27 12:09:34 DiskManager [23912] <<< DiskManager
+[DEBUG] 2025-11-27 12:09:34 AppLogicManager [23912]  GetRemovableUsbDiskList - loading page, disk scan:
+Disk.index = 1
+Disk.capabilities = 3,4,7
+Disk.caption = IT1 Disk 2.0 USB Device
+Disk.deviceId = \\.\PHYSICALDRIVE1
+Disk.interfaceType = USB
+Disk.mediaLoaded = true
+Disk.mediaType = Removable Media
+Disk.partitionCount = 1
+Disk.serialNumber = 
+Disk.size = 62528578560
+Disk.status = OK
+	Partition.deviceId = Disk #1, Partition #0
+	Partition.size = 32210157568
+		LogicalDisk.deviceId = D:
+		LogicalDisk.description = Removable Disk
+		LogicalDisk.fileSystem = exFAT
+		LogicalDisk.volumeName = HP_RECOVERY
+
+[FATAL] 2025-11-27 12:09:34 AppLogicManager [23912] <<< GetRemovableUsbDiskList - 1
+[FATAL] 2025-11-27 12:09:34 AppLogicManager [23912] >>> GetFriendlyDiskSize
+[FATAL] 2025-11-27 12:09:34 AppLogicManager [23912] <<< GetFriendlyDiskSize - 58.23 GB
+[FATAL] 2025-11-27 12:09:34 DiskManager [23912] >>> GetLogicalLetter - Device ID \\.\PHYSICALDRIVE1
+[FATAL] 2025-11-27 12:09:34 DiskManager [23912] <<< GetLogicalLetter - USB logicalDrive: D:
+[FATAL] 2025-11-27 12:09:34 PagePrepareUSB [23912] <<< PopulateRemovableUsbDiskList
+[INFO] 2025-11-27 12:09:34 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:09:34 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:09:34 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:09:34 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:09:34 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:09:34 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:09:34 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:09:34 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:09:34 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:09:34 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:09:34 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:09:34 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[FATAL] 2025-11-27 12:09:41 AppLogicManager [23912] >>> SetExecutionRecoveryStartTime
+[FATAL] 2025-11-27 12:09:41 AppLogicManager [23912] >>> InitExecutionTimeCalculator
+[FATAL] 2025-11-27 12:09:41 AppLogicManager [23912] <<< InitExecutionTimeCalculator
+[FATAL] 2025-11-27 12:09:41 ExecutionTimeCalculator [23912] >>> SetRecoveryStartTime
+[FATAL] 2025-11-27 12:09:41 ExecutionTimeCalculator [23912] <<< SetRecoveryStartTime
+[FATAL] 2025-11-27 12:09:41 AppLogicManager [23912] <<< SetExecutionRecoveryStartTime
+[FATAL] 2025-11-27 12:09:41 AppLogicManager [23912] >>> GetFriendlyDiskSize
+[FATAL] 2025-11-27 12:09:41 AppLogicManager [23912] <<< GetFriendlyDiskSize - 58.23 GB
+[INFO] 2025-11-27 12:09:41 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:09:41 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:09:41 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:09:41 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:09:41 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:09:41 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:09:47 Utils [24828]  SetUILayout - Set layout for left to rigt.
+[INFO] 2025-11-27 12:09:47 Utils [24828]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:09:47 Utils [24828]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:09:47 Utils [24828]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:09:47 Utils [24828]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:09:47 Utils [24828]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:09:47 Utils [24828]  GetTextScaleFactor - The error code is 0 and means that . 
+[FATAL] 2025-11-27 12:09:48 AppLogicManager [23912] >>> GetFriendlyDiskSize
+[FATAL] 2025-11-27 12:09:48 AppLogicManager [23912] <<< GetFriendlyDiskSize - 58.23 GB
+[INFO] 2025-11-27 12:09:48 PagePrepareUSB [23912]  OnBnClickedBtnNext - Begin to format usb
+[INFO] 2025-11-27 12:09:48 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:09:48 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:09:48 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:09:48 Utils [24372]  SetUILayout - Set layout for left to rigt.
+[INFO] 2025-11-27 12:09:48 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:09:48 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:09:48 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[FATAL] 2025-11-27 12:09:48 AppLogicManager [24372] >>> FormatDisk
+[FATAL] 2025-11-27 12:09:48 ExecutionTimeCalculator [24372] >>> SetFormatStartTime
+[FATAL] 2025-11-27 12:09:48 ExecutionTimeCalculator [24372] <<< SetFormatStartTime
+[INFO] 2025-11-27 12:09:48 AppLogicManager [24372]  FormatDisk - Creating disk partition layout
+[FATAL] 2025-11-27 12:09:48 DiskManager [24372] >>> CheckDiskIndexExist - The parameter is 1
+[FATAL] 2025-11-27 12:09:48 DiskManager [24372] >>> GetDiskIndexByWMI
+[FATAL] 2025-11-27 12:09:48 DiskManager [24372] <<< GetDiskIndexByWMI
+[DEBUG] 2025-11-27 12:09:48 DiskManager [24372]  CheckDiskIndexExist - The disk index(1) exist.
+[FATAL] 2025-11-27 12:09:48 DiskManager [24372] <<< CheckDiskIndexExist
+[FATAL] 2025-11-27 12:09:48 DownloadManagerAWS [24372] >>> DownloadObject - Kibana//DL_START.FLG
+[DEBUG] 2025-11-27 12:09:48 DownloadManagerAWS [24372]  DownloadObject - Initiating download of C:\Windows\Temp\DL_START.FLG from [hp-pa, ap-southeast-1]
+[DEBUG] 2025-11-27 12:09:48 DownloadManagerAWS [24372]  DownloadObject - Download the object(Kibana//DL_START.FLG) from cloud.
+[FATAL] 2025-11-27 12:09:48 AppLogicManager [24372] >>> SetLogLevel - Current level is debug and level parameter is info
+[INFO] 2025-11-27 12:09:48 Aws_Init_Cleanup [24372] Initiate AWS SDK for C++ with Version:1.6.25
+[INFO] 2025-11-27 12:09:48 Aws::Config::AWSConfigFileProfileConfigLoader [24372] Initializing config loader against fileName C:\Users\drsac\\.aws\config and using profilePrefix = 1
+[INFO] 2025-11-27 12:09:48 Aws::Config::AWSConfigFileProfileConfigLoader [24372] Unable to open config file C:\Users\drsac\\.aws\config for reading.
+[INFO] 2025-11-27 12:09:48 Aws::Config::AWSProfileConfigLoader [24372] Failed to reload configuration.
+[FATAL] 2025-11-27 12:09:48 AppLogicManager [24372] <<< SetLogLevel - info
+[INFO] 2025-11-27 12:09:48 WinHttpConnectionPoolMgr [4140] Attempting to aquire connection for hp-pa.s3.ap-southeast-1.amazonaws.com:443
+[INFO] 2025-11-27 12:09:48 WinHttpConnectionPoolMgr [4140] Connection now available, continuing.
+[INFO] 2025-11-27 12:09:48 TransferManager [4140] Transfer handle ID [47D2751C-B5DC-4995-8DCF-55E095C4FD76] Updated handle status from [NOT_STARTED] to [IN_PROGRESS].
+[INFO] 2025-11-27 12:09:48 WinHttpConnectionPoolMgr [4140] Attempting to aquire connection for hp-pa.s3.ap-southeast-1.amazonaws.com:443
+[INFO] 2025-11-27 12:09:48 WinHttpConnectionPoolMgr [4140] Connection now available, continuing.
+[INFO] 2025-11-27 12:09:48 TransferManager [4140] Transfer handle ID [47D2751C-B5DC-4995-8DCF-55E095C4FD76] Updated handle status from [IN_PROGRESS] to [COMPLETED].
+[INFO] 2025-11-27 12:09:48 DownloadManagerAWS [24372]  GetResultAfterDownload - Succeeded to download file: DL_START.FLG
+[FATAL] 2025-11-27 12:09:48 AppLogicManager [24372] >>> SetLogLevel - Current level is info and level parameter is debug
+[INFO] 2025-11-27 12:09:48 Aws_Init_Cleanup [24372] Initiate AWS SDK for C++ with Version:1.6.25
+[DEBUG] 2025-11-27 12:09:48 FileSystem [24372] Environment value for variable USERPROFILE is C:\Users\drsac
+[INFO] 2025-11-27 12:09:48 Aws::Config::AWSConfigFileProfileConfigLoader [24372] Initializing config loader against fileName C:\Users\drsac\\.aws\config and using profilePrefix = 1
+[INFO] 2025-11-27 12:09:48 Aws::Config::AWSConfigFileProfileConfigLoader [24372] Unable to open config file C:\Users\drsac\\.aws\config for reading.
+[INFO] 2025-11-27 12:09:48 Aws::Config::AWSProfileConfigLoader [24372] Failed to reload configuration.
+[FATAL] 2025-11-27 12:09:48 AppLogicManager [24372] <<< SetLogLevel - debug
+[FATAL] 2025-11-27 12:09:48 DownloadManagerAWS [24372] <<< DownloadObject - 1
+[DEBUG] 2025-11-27 12:09:48 KibanaFlagDownloader [24372]  DownloadSpecifiedFlag - Succeeded to download DL_START.FLG
+[INFO] 2025-11-27 12:09:48 KibanaFlagDownloader [24372]  DownloadSpecifiedFlag - Succeeded to remove flag(0000025AAD2F2680) from local space.
+[INFO] 2025-11-27 12:09:48 KibanaFlagDownloader [24372]  DownloadStartFlag - It is begining to recovery process now.
+[FATAL] 2025-11-27 12:09:48 DownloadManagerAWS [24372] >>> DownloadObject - Kibana//CRY_MODE.FLG
+[DEBUG] 2025-11-27 12:09:48 DownloadManagerAWS [24372]  DownloadObject - Initiating download of C:\Windows\Temp\CRY_MODE.FLG from [hp-pa, ap-southeast-1]
+[DEBUG] 2025-11-27 12:09:48 DownloadManagerAWS [24372]  DownloadObject - Download the object(Kibana//CRY_MODE.FLG) from cloud.
+[FATAL] 2025-11-27 12:09:48 AppLogicManager [24372] >>> SetLogLevel - Current level is debug and level parameter is info
+[INFO] 2025-11-27 12:09:48 Aws_Init_Cleanup [24372] Initiate AWS SDK for C++ with Version:1.6.25
+[INFO] 2025-11-27 12:09:48 Aws::Config::AWSConfigFileProfileConfigLoader [24372] Initializing config loader against fileName C:\Users\drsac\\.aws\config and using profilePrefix = 1
+[INFO] 2025-11-27 12:09:48 Aws::Config::AWSConfigFileProfileConfigLoader [24372] Unable to open config file C:\Users\drsac\\.aws\config for reading.
+[INFO] 2025-11-27 12:09:48 Aws::Config::AWSProfileConfigLoader [24372] Failed to reload configuration.
+[FATAL] 2025-11-27 12:09:48 AppLogicManager [24372] <<< SetLogLevel - info
+[INFO] 2025-11-27 12:09:48 WinHttpConnectionPoolMgr [12976] Attempting to aquire connection for hp-pa.s3.ap-southeast-1.amazonaws.com:443
+[INFO] 2025-11-27 12:09:48 WinHttpConnectionPoolMgr [12976] Connection now available, continuing.
+[INFO] 2025-11-27 12:09:48 TransferManager [12976] Transfer handle ID [8F5402EF-107F-4AA2-919C-88CCB858D2F4] Updated handle status from [NOT_STARTED] to [IN_PROGRESS].
+[INFO] 2025-11-27 12:09:48 WinHttpConnectionPoolMgr [12976] Attempting to aquire connection for hp-pa.s3.ap-southeast-1.amazonaws.com:443
+[INFO] 2025-11-27 12:09:48 WinHttpConnectionPoolMgr [12976] Connection now available, continuing.
+[INFO] 2025-11-27 12:09:48 TransferManager [12976] Transfer handle ID [8F5402EF-107F-4AA2-919C-88CCB858D2F4] Updated handle status from [IN_PROGRESS] to [COMPLETED].
+[INFO] 2025-11-27 12:09:48 DownloadManagerAWS [24372]  GetResultAfterDownload - Succeeded to download file: CRY_MODE.FLG
+[FATAL] 2025-11-27 12:09:48 AppLogicManager [24372] >>> SetLogLevel - Current level is info and level parameter is debug
+[INFO] 2025-11-27 12:09:48 Aws_Init_Cleanup [24372] Initiate AWS SDK for C++ with Version:1.6.25
+[DEBUG] 2025-11-27 12:09:48 FileSystem [24372] Environment value for variable USERPROFILE is C:\Users\drsac
+[INFO] 2025-11-27 12:09:48 Aws::Config::AWSConfigFileProfileConfigLoader [24372] Initializing config loader against fileName C:\Users\drsac\\.aws\config and using profilePrefix = 1
+[INFO] 2025-11-27 12:09:48 Aws::Config::AWSConfigFileProfileConfigLoader [24372] Unable to open config file C:\Users\drsac\\.aws\config for reading.
+[INFO] 2025-11-27 12:09:48 Aws::Config::AWSProfileConfigLoader [24372] Failed to reload configuration.
+[FATAL] 2025-11-27 12:09:48 AppLogicManager [24372] <<< SetLogLevel - debug
+[FATAL] 2025-11-27 12:09:48 DownloadManagerAWS [24372] <<< DownloadObject - 1
+[DEBUG] 2025-11-27 12:09:48 KibanaFlagDownloader [24372]  DownloadSpecifiedFlag - Succeeded to download CRY_MODE.FLG
+[INFO] 2025-11-27 12:09:48 KibanaFlagDownloader [24372]  DownloadSpecifiedFlag - Succeeded to remove flag(0000025AAD2F5980) from local space.
+[FATAL] 2025-11-27 12:09:48 DownloadManagerAWS [24372] >>> DownloadObject - Kibana//UWP.FLG
+[DEBUG] 2025-11-27 12:09:48 DownloadManagerAWS [24372]  DownloadObject - Initiating download of C:\Windows\Temp\UWP.FLG from [hp-pa, ap-southeast-1]
+[DEBUG] 2025-11-27 12:09:48 DownloadManagerAWS [24372]  DownloadObject - Download the object(Kibana//UWP.FLG) from cloud.
+[FATAL] 2025-11-27 12:09:48 AppLogicManager [24372] >>> SetLogLevel - Current level is debug and level parameter is info
+[INFO] 2025-11-27 12:09:48 Aws_Init_Cleanup [24372] Initiate AWS SDK for C++ with Version:1.6.25
+[INFO] 2025-11-27 12:09:48 Aws::Config::AWSConfigFileProfileConfigLoader [24372] Initializing config loader against fileName C:\Users\drsac\\.aws\config and using profilePrefix = 1
+[INFO] 2025-11-27 12:09:48 Aws::Config::AWSConfigFileProfileConfigLoader [24372] Unable to open config file C:\Users\drsac\\.aws\config for reading.
+[INFO] 2025-11-27 12:09:48 Aws::Config::AWSProfileConfigLoader [24372] Failed to reload configuration.
+[FATAL] 2025-11-27 12:09:48 AppLogicManager [24372] <<< SetLogLevel - info
+[INFO] 2025-11-27 12:09:48 WinHttpConnectionPoolMgr [24208] Attempting to aquire connection for hp-pa.s3.ap-southeast-1.amazonaws.com:443
+[INFO] 2025-11-27 12:09:48 WinHttpConnectionPoolMgr [24208] Connection now available, continuing.
+[INFO] 2025-11-27 12:09:49 TransferManager [24208] Transfer handle ID [2976C17C-636C-4F39-97FD-34D83F54FD9F] Updated handle status from [NOT_STARTED] to [IN_PROGRESS].
+[INFO] 2025-11-27 12:09:49 WinHttpConnectionPoolMgr [24208] Attempting to aquire connection for hp-pa.s3.ap-southeast-1.amazonaws.com:443
+[INFO] 2025-11-27 12:09:49 WinHttpConnectionPoolMgr [24208] Connection now available, continuing.
+[INFO] 2025-11-27 12:09:49 TransferManager [24208] Transfer handle ID [2976C17C-636C-4F39-97FD-34D83F54FD9F] Updated handle status from [IN_PROGRESS] to [COMPLETED].
+[INFO] 2025-11-27 12:09:49 DownloadManagerAWS [24372]  GetResultAfterDownload - Succeeded to download file: UWP.FLG
+[FATAL] 2025-11-27 12:09:49 AppLogicManager [24372] >>> SetLogLevel - Current level is info and level parameter is debug
+[INFO] 2025-11-27 12:09:49 Aws_Init_Cleanup [24372] Initiate AWS SDK for C++ with Version:1.6.25
+[DEBUG] 2025-11-27 12:09:49 FileSystem [24372] Environment value for variable USERPROFILE is C:\Users\drsac
+[INFO] 2025-11-27 12:09:49 Aws::Config::AWSConfigFileProfileConfigLoader [24372] Initializing config loader against fileName C:\Users\drsac\\.aws\config and using profilePrefix = 1
+[INFO] 2025-11-27 12:09:49 Aws::Config::AWSConfigFileProfileConfigLoader [24372] Unable to open config file C:\Users\drsac\\.aws\config for reading.
+[INFO] 2025-11-27 12:09:49 Aws::Config::AWSProfileConfigLoader [24372] Failed to reload configuration.
+[FATAL] 2025-11-27 12:09:49 AppLogicManager [24372] <<< SetLogLevel - debug
+[FATAL] 2025-11-27 12:09:49 DownloadManagerAWS [24372] <<< DownloadObject - 1
+[DEBUG] 2025-11-27 12:09:49 KibanaFlagDownloader [24372]  DownloadSpecifiedFlag - Succeeded to download UWP.FLG
+[INFO] 2025-11-27 12:09:49 KibanaFlagDownloader [24372]  DownloadSpecifiedFlag - Succeeded to remove flag(0000025AFDB9A760) from local space.
+[DEBUG] 2025-11-27 12:09:49 Utils [24372]  GetOutputByCmd - The executable command is powershell -command "Get-WmiObject -locale 1033 Win32_IP4RouteTAble | Where-Object {$_.Destination -eq '0.0.0.0'} | select -ExpandProperty InterfaceIndex"
+[INFO] 2025-11-27 12:09:50 Utils [24828]  SetUILayout - Set layout for left to rigt.
+[INFO] 2025-11-27 12:09:50 Utils [24828]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:09:50 Utils [24828]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:09:50 Utils [24828]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:09:50 Utils [24828]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:09:50 Utils [24828]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:09:50 Utils [24828]  GetTextScaleFactor - The error code is 0 and means that . 
+[DEBUG] 2025-11-27 12:09:50 Utils [24372]  GetOutputByCmd - The executable command is powershell -command "(Get-WMIObject -locale 1033 Win32_NetworkAdapterConfiguration | Where-Object {$_.InterfaceIndex -eq 16}).Description"
+[DEBUG] 2025-11-27 12:09:51 Utils [24372]  IsWifiNetwork - The netowrk interface index is 16 and the description of network adapter is 'Realtek RTL8822CE 802.11ac PCIe Adapter'. 
+[DEBUG] 2025-11-27 12:09:51 Utils [24372]  GetOutputByCmd - The executable command is powershell -command "(Get-WMIObject -locale 1033 Win32_NetworkAdapterConfiguration | Where-Object {$_.InterfaceIndex -eq 16})"
+[DEBUG] 2025-11-27 12:09:52 Utils [24372]  LogNetworkAdapterInfo - This detail of network interface index(16) is below.
+DHCPEnabled      : True
+IPAddress        : {192.168.29.180, fe80::349:83d7:6e6a:c310, 2405:201:500d:9ceb:51b4:e21d:c983:b30c, 
+                   2405:201:500d:9ceb:23e4:5e2b:4d6e:6276}
+DefaultIPGateway : {192.168.29.1, fe80::8e83:94ff:fec1:1886}
+DNSDomain        : 
+ServiceName      : RTWlanE
+Description      : Realtek RTL8822CE 802.11ac PCIe Adapter
+Index            : 0. 
+[DEBUG] 2025-11-27 12:09:52 Utils [24372]  IsWifiNetwork - The list of network interface index is 16
+[DEBUG] 2025-11-27 12:09:52 Utils [24372]  IsWifiNetwork - No related symbol could be identified and the description is REALTEK RTL8822CE 802.11AC PCIE ADAPTER
+[DEBUG] 2025-11-27 12:09:52 Utils [24372]  IsWifiNetwork - The network type of this PC is NOT Wireless
+[FATAL] 2025-11-27 12:09:52 DownloadManagerAWS [24372] >>> DownloadObject - Kibana//START_WAN.FLG
+[DEBUG] 2025-11-27 12:09:52 DownloadManagerAWS [24372]  DownloadObject - Initiating download of C:\Windows\Temp\START_WAN.FLG from [hp-pa, ap-southeast-1]
+[DEBUG] 2025-11-27 12:09:52 DownloadManagerAWS [24372]  DownloadObject - Download the object(Kibana//START_WAN.FLG) from cloud.
+[FATAL] 2025-11-27 12:09:52 AppLogicManager [24372] >>> SetLogLevel - Current level is debug and level parameter is info
+[INFO] 2025-11-27 12:09:52 Aws_Init_Cleanup [24372] Initiate AWS SDK for C++ with Version:1.6.25
+[INFO] 2025-11-27 12:09:52 Aws::Config::AWSConfigFileProfileConfigLoader [24372] Initializing config loader against fileName C:\Users\drsac\\.aws\config and using profilePrefix = 1
+[INFO] 2025-11-27 12:09:52 Aws::Config::AWSConfigFileProfileConfigLoader [24372] Unable to open config file C:\Users\drsac\\.aws\config for reading.
+[INFO] 2025-11-27 12:09:52 Aws::Config::AWSProfileConfigLoader [24372] Failed to reload configuration.
+[FATAL] 2025-11-27 12:09:52 AppLogicManager [24372] <<< SetLogLevel - info
+[INFO] 2025-11-27 12:09:52 WinHttpConnectionPoolMgr [20368] Attempting to aquire connection for hp-pa.s3.ap-southeast-1.amazonaws.com:443
+[INFO] 2025-11-27 12:09:52 WinHttpConnectionPoolMgr [20368] Connection now available, continuing.
+[INFO] 2025-11-27 12:09:52 TransferManager [20368] Transfer handle ID [A60F38C8-1F94-42FD-B412-14AC2B2D3DEF] Updated handle status from [NOT_STARTED] to [IN_PROGRESS].
+[INFO] 2025-11-27 12:09:52 WinHttpConnectionPoolMgr [20368] Attempting to aquire connection for hp-pa.s3.ap-southeast-1.amazonaws.com:443
+[INFO] 2025-11-27 12:09:52 WinHttpConnectionPoolMgr [20368] Connection now available, continuing.
+[INFO] 2025-11-27 12:09:52 TransferManager [20368] Transfer handle ID [A60F38C8-1F94-42FD-B412-14AC2B2D3DEF] Updated handle status from [IN_PROGRESS] to [COMPLETED].
+[INFO] 2025-11-27 12:09:52 DownloadManagerAWS [24372]  GetResultAfterDownload - Succeeded to download file: START_WAN.FLG
+[FATAL] 2025-11-27 12:09:52 AppLogicManager [24372] >>> SetLogLevel - Current level is info and level parameter is debug
+[INFO] 2025-11-27 12:09:52 Aws_Init_Cleanup [24372] Initiate AWS SDK for C++ with Version:1.6.25
+[DEBUG] 2025-11-27 12:09:52 FileSystem [24372] Environment value for variable USERPROFILE is C:\Users\drsac
+[INFO] 2025-11-27 12:09:52 Aws::Config::AWSConfigFileProfileConfigLoader [24372] Initializing config loader against fileName C:\Users\drsac\\.aws\config and using profilePrefix = 1
+[INFO] 2025-11-27 12:09:52 Aws::Config::AWSConfigFileProfileConfigLoader [24372] Unable to open config file C:\Users\drsac\\.aws\config for reading.
+[INFO] 2025-11-27 12:09:52 Aws::Config::AWSProfileConfigLoader [24372] Failed to reload configuration.
+[FATAL] 2025-11-27 12:09:52 AppLogicManager [24372] <<< SetLogLevel - debug
+[FATAL] 2025-11-27 12:09:52 DownloadManagerAWS [24372] <<< DownloadObject - 1
+[DEBUG] 2025-11-27 12:09:52 KibanaFlagDownloader [24372]  DownloadSpecifiedFlag - Succeeded to download START_WAN.FLG
+[INFO] 2025-11-27 12:09:52 KibanaFlagDownloader [24372]  DownloadSpecifiedFlag - Succeeded to remove flag(0000025AAD2EF600) from local space.
+[FATAL] 2025-11-27 12:09:52 AppLogicManager [24372] >>> CreateUSBPartition
+[DEBUG] 2025-11-27 12:09:52 AppLogicManager [24372]  CreateUSBPartition - Greater than 32G of USB drive and we use the 30G as the partition size.
+[FATAL] 2025-11-27 12:09:52 DiskManager [24372] >>> CreateRecoveryUSBDriveLayoutOnePart
+[FATAL] 2025-11-27 12:09:52 DiskManager [24372] >>> GetLogicalDriveOnDiskIndex - index 1
+[FATAL] 2025-11-27 12:09:52 DiskManager [24372] <<< GetLogicalDriveOnDiskIndex - USB logicalDrive: D:
+[FATAL] 2025-11-27 12:09:52 DiskManager [24372] >>> RunDiskpartScript
+[FATAL] 2025-11-27 12:09:52 AppLogicManager [24372] >>> GetTempDir
+[FATAL] 2025-11-27 12:09:52 AppLogicManager [24372] <<< GetTempDir - C:\Windows\Temp\
+[DEBUG] 2025-11-27 12:09:52 DiskManager [24372]  RunDiskpartScript - Record the executing commands as below 
+
+[DEBUG] 2025-11-27 12:09:52 DiskManager [24372]  RunDiskpartScript - rescan
+sel disk 1
+clean
+convert mbr
+create partition primary SIZE=30718
+active
+format fs=fat32 label=HP_RECOVERY quick
+assign letter=D
+
+[DEBUG] 2025-11-27 12:09:52 Utils [24372]  GetOutputByCmd - The executable command is diskpart /s C:\Windows\Temp\hprecoverydiskpart_BD190976-3F27-42EF-9863-88A50C3FD5B3.txt
+[INFO] 2025-11-27 12:09:54 Utils [24828]  SetUILayout - Set layout for left to rigt.
+[INFO] 2025-11-27 12:09:54 Utils [24828]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:09:54 Utils [24828]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:09:54 Utils [24828]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:09:54 Utils [24828]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:09:54 Utils [24828]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:09:54 Utils [24828]  GetTextScaleFactor - The error code is 0 and means that . 
+[FATAL] 2025-11-27 12:09:58 PagePrepareUSB [23912] >>> PopulateRemovableUsbDiskList
+[FATAL] 2025-11-27 12:09:58 AppLogicManager [23912] >>> GetRemovableUsbDiskList
+[FATAL] 2025-11-27 12:09:58 DiskManager [23912] >>> DiskManager
+[FATAL] 2025-11-27 12:09:58 DiskManager [23912] >>> ScanDisks
+[DEBUG] 2025-11-27 12:09:58 DiskManager [24372]  RunDiskpartScript - The output of diskpart command as below. 
+
+Microsoft DiskPart version 10.0.26100.1150
+
+Copyright (C) Microsoft Corporation.
+On computer: ATHARVA
+
+Please wait while DiskPart scans your configuration...
+
+DiskPart has finished scanning your configuration.
+
+Disk 1 is now the selected disk.
+
+DiskPart succeeded in cleaning the disk.
+
+DiskPart successfully converted the selected disk to MBR format.
+
+DiskPart succeeded in creating the specified partition.
+
+DiskPart marked the current partition as active.
+
+    0 percent completed    0 percent completed    0 percent completed    0 percent completed    0 percent completed    0 percent completed    0 percent completed    0 percent completed    0 percent completed    0 percent completed    0 percent completed  100 percent completed
+
+DiskPart successfully formatted the volume.
+
+DiskPart successfully assigned the drive letter or mount point.
+
+[FATAL] 2025-11-27 12:09:58 DiskManager [24372] <<< RunDiskpartScript
+[FATAL] 2025-11-27 12:09:58 DiskManager [24372] >>> ScanPartitionsFor
+[DEBUG] 2025-11-27 12:09:58 DiskManager [24372]  ScanPartitionsFor - disk 1
+[FATAL] 2025-11-27 12:09:58 DiskManager [24372] >>> ScanLogicalDisksFor - Disk #1, Partition #0
+[FATAL] 2025-11-27 12:09:58 DiskManager [24372] <<< ScanLogicalDisksFor - logical disk count 1
+[DEBUG] 2025-11-27 12:09:58 DiskManager [24372]  ScanPartitionsFor - partition count 2
+[FATAL] 2025-11-27 12:09:58 DiskManager [24372] <<< ScanPartitionsFor
+[FATAL] 2025-11-27 12:09:58 DiskManager [24372] <<< CreateRecoveryUSBDriveLayoutOnePart - 1
+[DEBUG] 2025-11-27 12:09:58 AppLogicManager [24372]  CreateUSBPartition - Succeeded to execute `CreateUSBPartition` function.
+[FATAL] 2025-11-27 12:09:58 DiskManager [23912] >>> ScanPartitionsFor
+[DEBUG] 2025-11-27 12:09:58 DiskManager [23912]  ScanPartitionsFor - disk 0
+[FATAL] 2025-11-27 12:09:59 DiskManager [23912] >>> ScanLogicalDisksFor - Disk #0, Partition #0
+[FATAL] 2025-11-27 12:09:59 DiskManager [23912] <<< ScanLogicalDisksFor - logical disk count 0
+[FATAL] 2025-11-27 12:09:59 DiskManager [23912] >>> ScanLogicalDisksFor - Disk #0, Partition #1
+[FATAL] 2025-11-27 12:09:59 DiskManager [23912] <<< ScanLogicalDisksFor - logical disk count 1
+[FATAL] 2025-11-27 12:09:59 DiskManager [23912] >>> ScanLogicalDisksFor - Disk #0, Partition #2
+[FATAL] 2025-11-27 12:09:59 DiskManager [23912] <<< ScanLogicalDisksFor - logical disk count 0
+[DEBUG] 2025-11-27 12:09:59 DiskManager [23912]  ScanPartitionsFor - partition count 3
+[FATAL] 2025-11-27 12:09:59 DiskManager [23912] <<< ScanPartitionsFor
+[FATAL] 2025-11-27 12:09:59 DiskManager [23912] >>> ScanPartitionsFor
+[DEBUG] 2025-11-27 12:09:59 DiskManager [23912]  ScanPartitionsFor - disk 1
+[FATAL] 2025-11-27 12:09:59 DiskManager [23912] >>> ScanLogicalDisksFor - Disk #1, Partition #0
+[FATAL] 2025-11-27 12:09:59 DiskManager [23912] <<< ScanLogicalDisksFor - logical disk count 1
+[DEBUG] 2025-11-27 12:09:59 DiskManager [23912]  ScanPartitionsFor - partition count 1
+[FATAL] 2025-11-27 12:09:59 DiskManager [23912] <<< ScanPartitionsFor
+[FATAL] 2025-11-27 12:09:59 DiskManager [23912] <<< ScanDisks - disk count 2
+[FATAL] 2025-11-27 12:09:59 DiskManager [23912] <<< DiskManager
+[DEBUG] 2025-11-27 12:09:59 AppLogicManager [23912]  GetRemovableUsbDiskList - initial disk scan:
+Disk.index = 1
+Disk.capabilities = 3,4,7
+Disk.caption = IT1 Disk 2.0 USB Device
+Disk.deviceId = \\.\PHYSICALDRIVE1
+Disk.interfaceType = USB
+Disk.mediaLoaded = true
+Disk.mediaType = Removable Media
+Disk.partitionCount = 1
+Disk.serialNumber = 
+Disk.size = 62528578560
+Disk.status = OK
+	Partition.deviceId = Disk #1, Partition #0
+	Partition.size = 32210157568
+		LogicalDisk.deviceId = D:
+		LogicalDisk.description = Removable Disk
+		LogicalDisk.fileSystem = exFAT
+		LogicalDisk.volumeName = HP_RECOVERY
+	Partition.deviceId = Disk #1, Partition #0
+	Partition.size = 32210157568
+		LogicalDisk.deviceId = D:
+		LogicalDisk.description = Removable Disk
+		LogicalDisk.fileSystem = FAT32
+		LogicalDisk.volumeName = HP_RECOVERY
+
+[DEBUG] 2025-11-27 12:09:59 AppLogicManager [23912]  GetRemovableUsbDiskList - after filtering by USB, Capability 7, and size:
+Disk.index = 1
+Disk.capabilities = 3,4,7
+Disk.caption = IT1 Disk 2.0 USB Device
+Disk.deviceId = \\.\PHYSICALDRIVE1
+Disk.interfaceType = USB
+Disk.mediaLoaded = true
+Disk.mediaType = Removable Media
+Disk.partitionCount = 1
+Disk.serialNumber = 
+Disk.size = 62528578560
+Disk.status = OK
+	Partition.deviceId = Disk #1, Partition #0
+	Partition.size = 32210157568
+		LogicalDisk.deviceId = D:
+		LogicalDisk.description = Removable Disk
+		LogicalDisk.fileSystem = FAT32
+		LogicalDisk.volumeName = HP_RECOVERY
+
+[FATAL] 2025-11-27 12:09:59 AppLogicManager [23912] <<< GetRemovableUsbDiskList - 1
+[FATAL] 2025-11-27 12:09:59 AppLogicManager [23912] >>> GetFriendlyDiskSize
+[FATAL] 2025-11-27 12:09:59 AppLogicManager [23912] <<< GetFriendlyDiskSize - 58.23 GB
+[FATAL] 2025-11-27 12:09:59 DiskManager [23912] >>> GetLogicalLetter - Device ID \\.\PHYSICALDRIVE1
+[FATAL] 2025-11-27 12:09:59 DiskManager [23912] <<< GetLogicalLetter - USB logicalDrive: D:
+[FATAL] 2025-11-27 12:09:59 PagePrepareUSB [23912] <<< PopulateRemovableUsbDiskList
+[FATAL] 2025-11-27 12:09:59 AppLogicManager [24372] <<< CreateUSBPartition - 1
+[INFO] 2025-11-27 12:09:59 AppLogicManager [24372]  FormatDisk - Successed to finish this stage
+[FATAL] 2025-11-27 12:09:59 ExecutionTimeCalculator [24372] >>> SetFormatEndTime
+[FATAL] 2025-11-27 12:09:59 ExecutionTimeCalculator [24372] <<< SetFormatEndTime
+[FATAL] 2025-11-27 12:09:59 AppLogicManager [24372] <<< FormatDisk - 1
+[INFO] 2025-11-27 12:09:59 PagePrepareUSB [23912]  OnBnClickedBtnNext - Begin to download iso files and extract into USB
+[INFO] 2025-11-27 12:09:59 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:09:59 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:09:59 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:09:59 Utils [20860]  SetUILayout - Set layout for left to rigt.
+[FATAL] 2025-11-27 12:09:59 AppLogicManager [20860] >>> MeasureNetworkLatencyTimeOverCurrentBucket
+[DEBUG] 2025-11-27 12:09:59 AppLogicManager [20860]  MeasureNetworkLatencyTimeOverCurrentBucket - The endpoint URL doesn't mapping to hp-pa
+[INFO] 2025-11-27 12:09:59 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[FATAL] 2025-11-27 12:09:59 AppLogicManager [20860] <<< MeasureNetworkLatencyTimeOverCurrentBucket
+[FATAL] 2025-11-27 12:09:59 AppLogicManager [20860] >>> DownloadFiles
+[DEBUG] 2025-11-27 12:09:59 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:09:59 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[FATAL] 2025-11-27 12:09:59 AppLogicManager [20860] >>> GetTempDir
+[FATAL] 2025-11-27 12:09:59 AppLogicManager [20860] <<< GetTempDir - C:\Windows\Temp\
+[FATAL] 2025-11-27 12:09:59 AppLogicManager [20860] >>> TakeExistingFile
+[FATAL] 2025-11-27 12:09:59 AppLogicManager [20860] <<< TakeExistingFile - This file already exists(P17867-D61.ISO).
+[INFO] 2025-11-27 12:09:59 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[INFO] 2025-11-27 12:09:59 AppLogicManager [20860]  DownloadFiles - Download success or there is already the image in target drive.
+[FATAL] 2025-11-27 12:09:59 AppLogicManager [20860] >>> CheckLetterForRecoveryDrive
+[FATAL] 2025-11-27 12:09:59 DiskManager [20860] >>> GetLogicalLetter - Device ID \\.\PHYSICALDRIVE1
+[FATAL] 2025-11-27 12:09:59 DiskManager [20860] <<< GetLogicalLetter - USB logicalDrive: D:
+[FATAL] 2025-11-27 12:09:59 AppLogicManager [20860] <<< CheckLetterForRecoveryDrive - CheckLetterForRecoveryDrive return D:\
+[FATAL] 2025-11-27 12:09:59 ExecutionTimeCalculator [20860] >>> SetExtractStartTime
+[FATAL] 2025-11-27 12:09:59 ExecutionTimeCalculator [20860] >>> MapUpdateStartTime - P17867-D61.ISO
+[FATAL] 2025-11-27 12:09:59 ExecutionTimeCalculator [20860] >>> MapHasKey - P17867-D61.ISO
+[FATAL] 2025-11-27 12:09:59 ExecutionTimeCalculator [20860] <<< MapHasKey - 0
+[FATAL] 2025-11-27 12:09:59 ExecutionTimeCalculator [20860] <<< MapUpdateStartTime
+[FATAL] 2025-11-27 12:09:59 ExecutionTimeCalculator [20860] <<< SetExtractStartTime
+[DEBUG] 2025-11-27 12:09:59 AppLogicManager [20860]  MountImageViaVirtualDisk - Mount ISO -- C:\Windows\Temp\P17867-D61.ISO
+[FATAL] 2025-11-27 12:09:59 PagePrepareUSB [23912] >>> PopulateRemovableUsbDiskList
+[FATAL] 2025-11-27 12:09:59 AppLogicManager [23912] >>> GetRemovableUsbDiskList
+[FATAL] 2025-11-27 12:09:59 DiskManager [23912] >>> DiskManager
+[FATAL] 2025-11-27 12:09:59 DiskManager [23912] >>> ScanDisks
+[INFO] 2025-11-27 12:09:59 Utils [20860]  ISOMountVirtualDisk - Succeeded to mount disk for C:\Windows\Temp\P17867-D61.ISO
+[FATAL] 2025-11-27 12:09:59 Utils [20860] >>> GetDriveLetter
+[FATAL] 2025-11-27 12:09:59 Utils [20860] <<< GetDriveLetter - DriveLetter: E:\
+[DEBUG] 2025-11-27 12:09:59 AppLogicManager [20860]  ExtractImage - Get drive letter of virtual disk -- E:\
+[DEBUG] 2025-11-27 12:09:59 AppLogicManager [20860]  ExtractImage - Copy file to E:\*.* from D:\P17867-D61
+[DEBUG] 2025-11-27 12:09:59 AppLogicManager [20860]  ExtractImage - The available space in D:\ is 32193331200 bytes before extracting P17867-D61.ISO
+[DEBUG] 2025-11-27 12:09:59 Utils [14648]  OperateFolder - Copy E:\*.* into D:\P17867-D61
+[FATAL] 2025-11-27 12:09:59 DiskManager [23912] >>> ScanPartitionsFor
+[DEBUG] 2025-11-27 12:09:59 DiskManager [23912]  ScanPartitionsFor - disk 0
+[FATAL] 2025-11-27 12:09:59 DiskManager [23912] >>> ScanLogicalDisksFor - Disk #0, Partition #0
+[FATAL] 2025-11-27 12:09:59 DiskManager [23912] <<< ScanLogicalDisksFor - logical disk count 0
+[FATAL] 2025-11-27 12:09:59 DiskManager [23912] >>> ScanLogicalDisksFor - Disk #0, Partition #1
+[FATAL] 2025-11-27 12:09:59 DiskManager [23912] <<< ScanLogicalDisksFor - logical disk count 1
+[FATAL] 2025-11-27 12:09:59 DiskManager [23912] >>> ScanLogicalDisksFor - Disk #0, Partition #2
+[DEBUG] 2025-11-27 12:09:59 DiskManager [23912]  ScanPartitionsFor - partition count 3
+[FATAL] 2025-11-27 12:09:59 DiskManager [23912] <<< ScanPartitionsFor
+[DEBUG] 2025-11-27 12:09:59 DiskManager [23912]  ScanPartitionsFor - disk 1
+[FATAL] 2025-11-27 12:09:59 DiskManager [23912] >>> ScanLogicalDisksFor - Disk #1, Partition #0
+[DEBUG] 2025-11-27 12:09:59 DiskManager [23912]  ScanPartitionsFor - partition count 1
+[FATAL] 2025-11-27 12:09:59 DiskManager [23912] <<< ScanDisks - disk count 2
+[FATAL] 2025-11-27 12:09:59 DiskManager [23912] <<< DiskManager
+[FATAL] 2025-11-27 12:09:59 AppLogicManager [23912] <<< GetRemovableUsbDiskList - 1
+[FATAL] 2025-11-27 12:09:59 AppLogicManager [23912] >>> GetFriendlyDiskSize
+[FATAL] 2025-11-27 12:09:59 AppLogicManager [23912] <<< GetFriendlyDiskSize - 58.23 GB
+[FATAL] 2025-11-27 12:09:59 PagePrepareUSB [23912] <<< PopulateRemovableUsbDiskList
+[DEBUG] 2025-11-27 12:34:37 Utils [14648]  OperateFolder - The return value to execute `SHFileOperation` is 0
+[DEBUG] 2025-11-27 12:34:38 AppLogicManager [20860]  ExtractImage - The available space in D:\ is 15825469440 bytes after extracting P17867-D61.ISO
+[INFO] 2025-11-27 12:34:38 Utils [20860]  ISOUnmountVirtualDisk - Succeeded to execute DetachVirtualDisk function.
+[INFO] 2025-11-27 12:34:38 Utils [20860]  ISOUnmountVirtualDisk - Succeeded to unmount disk.
+[INFO] 2025-11-27 12:34:38 Utils [20860]  ISOUnmountVirtualDisk - Close the handle of virtual disk.
+[FATAL] 2025-11-27 12:34:38 ExecutionTimeCalculator [20860] >>> SetExtractEndTime
+[FATAL] 2025-11-27 12:34:38 ExecutionTimeCalculator [20860] >>> MapUpdateEndTime - P17867-D61.ISO
+[FATAL] 2025-11-27 12:34:38 ExecutionTimeCalculator [20860] <<< MapHasKey - 1
+[INFO] 2025-11-27 12:34:38 ExecutionTimeCalculator [20860]  MapUpdateEndTime - This time period of execution is 0 00:24:39 for the key(P17867-D61.ISO)
+[FATAL] 2025-11-27 12:34:38 ExecutionTimeCalculator [20860] <<< MapUpdateEndTime
+[FATAL] 2025-11-27 12:34:38 ExecutionTimeCalculator [20860] <<< SetExtractEndTime
+[FATAL] 2025-11-27 12:34:38 ExecutionTimeCalculator [20860] >>> SetHashStartTime
+[FATAL] 2025-11-27 12:34:38 ExecutionTimeCalculator [20860] <<< SetHashStartTime
+[DEBUG] 2025-11-27 12:34:38 AppLogicManager [20860]  VerifyContentHash - Calculating content hash for P17867-D61.ISO. 
+[DEBUG] 2025-11-27 12:34:38 Utils [20860]  CalculateContentHash - Calcalate for SHA256
+[INFO] 2025-11-27 12:47:34 Utils [20860]  HashDataCollect - EXCLUDE: D:\P17867-D61\PRELOAD\INFO.DAT
+[DEBUG] 2025-11-27 12:48:10 Utils [20860]  CalculateContentHash - The hash after calculating is 27db34890042cda8a891ea3546cc493e6338ce5c2609f39f7dc632ce92cd89aa
+[INFO] 2025-11-27 12:48:10 AppLogicManager [20860]  VerifyContentHash - Hash verification succeeded
+[FATAL] 2025-11-27 12:48:10 ExecutionTimeCalculator [20860] >>> SetHashEndTime
+[INFO] 2025-11-27 12:48:10 ExecutionTimeCalculator [20860]  MapUpdateEndTime - This time period of execution is 0 00:13:32 for the key(P17867-D61.ISO)
+[FATAL] 2025-11-27 12:48:10 ExecutionTimeCalculator [20860] <<< SetHashEndTime
+[FATAL] 2025-11-27 12:48:10 AppLogicManager [20860] <<< DownloadFiles - DownloadFiles return 1
+[INFO] 2025-11-27 12:48:10 PagePrepareUSB [23912]  OnBnClickedBtnNext - Begin to relocate files from USB
+[INFO] 2025-11-27 12:48:10 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:48:10 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:48:10 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:48:10 Utils [2416]  SetUILayout - Set layout for left to rigt.
+[FATAL] 2025-11-27 12:48:10 AppLogicManager [2416] >>> CheckLetterForRecoveryDrive
+[FATAL] 2025-11-27 12:48:10 DiskManager [2416] >>> GetLogicalLetter - Device ID \\.\PHYSICALDRIVE1
+[FATAL] 2025-11-27 12:48:10 DiskManager [2416] <<< GetLogicalLetter - USB logicalDrive: D:
+[FATAL] 2025-11-27 12:48:10 AppLogicManager [2416] <<< CheckLetterForRecoveryDrive - CheckLetterForRecoveryDrive return D:\
+[INFO] 2025-11-27 12:48:10 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:48:10 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:48:10 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[DEBUG] 2025-11-27 12:48:10 AppLogicManager [2416]  RelocateDownloads - For allocation, target dir: D:\
+[DEBUG] 2025-11-27 12:48:10 AppLogicManager [2416]  RelocateDownloads - file name count: 1
+[DEBUG] 2025-11-27 12:48:10 Utils [2416]  OperateFolder - Move D:\P17867-D61\*.* into D:\
+[INFO] 2025-11-27 12:48:10 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:48:10 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:48:10 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:48:10 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:48:10 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:48:10 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[DEBUG] 2025-11-27 12:48:11 Utils [2416]  OperateFolder - The return value to execute `SHFileOperation` is 0
+[INFO] 2025-11-27 12:48:11 AppLogicManager [2416]  RelocateDownloads - Relocation succeeded for the file: P17867-D61.ISO
+[FATAL] 2025-11-27 12:48:11 AppLogicManager [2416] <<< RelocateDownloads - RelocateDownloads return 1
+[INFO] 2025-11-27 12:48:11 PagePrepareUSB [23912]  OnBnClickedBtnNext - Begin to check usb content
+[INFO] 2025-11-27 12:48:11 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:48:11 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:48:11 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:48:11 Utils [11872]  SetUILayout - Set layout for left to rigt.
+[FATAL] 2025-11-27 12:48:11 AppLogicManager [11872] >>> VerifyRecoveryMediaSize
+[INFO] 2025-11-27 12:48:11 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:48:11 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:48:11 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[FATAL] 2025-11-27 12:48:11 AppLogicManager [11872] >>> CheckLetterForRecoveryDrive
+[FATAL] 2025-11-27 12:48:11 DiskManager [11872] >>> GetLogicalLetter - Device ID \\.\PHYSICALDRIVE1
+[FATAL] 2025-11-27 12:48:11 DiskManager [11872] <<< GetLogicalLetter - USB logicalDrive: D:
+[FATAL] 2025-11-27 12:48:11 AppLogicManager [11872] <<< CheckLetterForRecoveryDrive - CheckLetterForRecoveryDrive return D:\
+[DEBUG] 2025-11-27 12:48:11 AppLogicManager [11872]  VerifyRecoveryMediaSize - For check, target dir: D:\
+[DEBUG] 2025-11-27 12:48:11 AppLogicManager [11872]  VerifyRecoveryMediaSize - The total size of all extraction files is 16367894528
+[DEBUG] 2025-11-27 12:48:11 AppLogicManager [11872]  VerifyRecoveryMediaSize - The total size of download files from cloud is 16368316416
+[DEBUG] 2025-11-27 12:48:11 AppLogicManager [11872]  VerifyRecoveryMediaSize - The usage percentage from the USB drive is 0.999974
+[INFO] 2025-11-27 12:48:11 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:48:11 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:48:11 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:48:11 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:48:11 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:48:11 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[FATAL] 2025-11-27 12:48:11 AppLogicManager [11872] <<< VerifyRecoveryMediaSize - CheckDownloads return 1
+[FATAL] 2025-11-27 12:48:11 DownloadManagerAWS [11872] >>> DownloadObject - Kibana//DONE_WAN.FLG
+[DEBUG] 2025-11-27 12:48:11 DownloadManagerAWS [11872]  DownloadObject - Initiating download of C:\Windows\Temp\DONE_WAN.FLG from [hp-pa, ap-southeast-1]
+[DEBUG] 2025-11-27 12:48:11 DownloadManagerAWS [11872]  DownloadObject - Download the object(Kibana//DONE_WAN.FLG) from cloud.
+[FATAL] 2025-11-27 12:48:11 AppLogicManager [11872] >>> SetLogLevel - Current level is debug and level parameter is info
+[INFO] 2025-11-27 12:48:11 Aws_Init_Cleanup [11872] Initiate AWS SDK for C++ with Version:1.6.25
+[INFO] 2025-11-27 12:48:11 Aws::Config::AWSConfigFileProfileConfigLoader [11872] Initializing config loader against fileName C:\Users\drsac\\.aws\config and using profilePrefix = 1
+[INFO] 2025-11-27 12:48:11 Aws::Config::AWSConfigFileProfileConfigLoader [11872] Unable to open config file C:\Users\drsac\\.aws\config for reading.
+[INFO] 2025-11-27 12:48:11 Aws::Config::AWSProfileConfigLoader [11872] Failed to reload configuration.
+[FATAL] 2025-11-27 12:48:11 AppLogicManager [11872] <<< SetLogLevel - info
+[INFO] 2025-11-27 12:48:11 WinHttpConnectionPoolMgr [10684] Attempting to aquire connection for hp-pa.s3.ap-southeast-1.amazonaws.com:443
+[INFO] 2025-11-27 12:48:11 WinHttpConnectionPoolMgr [10684] Connection now available, continuing.
+[INFO] 2025-11-27 12:48:11 TransferManager [10684] Transfer handle ID [CD264120-FFA8-441F-8A84-8A4C422F8F33] Updated handle status from [NOT_STARTED] to [IN_PROGRESS].
+[INFO] 2025-11-27 12:48:11 WinHttpConnectionPoolMgr [10684] Attempting to aquire connection for hp-pa.s3.ap-southeast-1.amazonaws.com:443
+[INFO] 2025-11-27 12:48:11 WinHttpConnectionPoolMgr [10684] Connection now available, continuing.
+[INFO] 2025-11-27 12:48:12 TransferManager [10684] Transfer handle ID [CD264120-FFA8-441F-8A84-8A4C422F8F33] Updated handle status from [IN_PROGRESS] to [COMPLETED].
+[INFO] 2025-11-27 12:48:12 DownloadManagerAWS [11872]  GetResultAfterDownload - Succeeded to download file: DONE_WAN.FLG
+[FATAL] 2025-11-27 12:48:12 AppLogicManager [11872] >>> SetLogLevel - Current level is info and level parameter is debug
+[INFO] 2025-11-27 12:48:12 Aws_Init_Cleanup [11872] Initiate AWS SDK for C++ with Version:1.6.25
+[DEBUG] 2025-11-27 12:48:12 FileSystem [11872] Environment value for variable USERPROFILE is C:\Users\drsac
+[INFO] 2025-11-27 12:48:12 Aws::Config::AWSConfigFileProfileConfigLoader [11872] Initializing config loader against fileName C:\Users\drsac\\.aws\config and using profilePrefix = 1
+[INFO] 2025-11-27 12:48:12 Aws::Config::AWSConfigFileProfileConfigLoader [11872] Unable to open config file C:\Users\drsac\\.aws\config for reading.
+[INFO] 2025-11-27 12:48:12 Aws::Config::AWSProfileConfigLoader [11872] Failed to reload configuration.
+[FATAL] 2025-11-27 12:48:12 AppLogicManager [11872] <<< SetLogLevel - debug
+[FATAL] 2025-11-27 12:48:12 DownloadManagerAWS [11872] <<< DownloadObject - 1
+[DEBUG] 2025-11-27 12:48:12 KibanaFlagDownloader [11872]  DownloadSpecifiedFlag - Succeeded to download DONE_WAN.FLG
+[INFO] 2025-11-27 12:48:12 KibanaFlagDownloader [11872]  DownloadSpecifiedFlag - Succeeded to remove flag(0000025AAD2EE400) from local space.
+[FATAL] 2025-11-27 12:48:12 DownloadManagerAWS [11872] >>> DownloadObject - Kibana//DL_DONE.FLG
+[DEBUG] 2025-11-27 12:48:12 DownloadManagerAWS [11872]  DownloadObject - Initiating download of C:\Windows\Temp\DL_DONE.FLG from [hp-pa, ap-southeast-1]
+[DEBUG] 2025-11-27 12:48:12 DownloadManagerAWS [11872]  DownloadObject - Download the object(Kibana//DL_DONE.FLG) from cloud.
+[FATAL] 2025-11-27 12:48:12 AppLogicManager [11872] >>> SetLogLevel - Current level is debug and level parameter is info
+[INFO] 2025-11-27 12:48:12 Aws_Init_Cleanup [11872] Initiate AWS SDK for C++ with Version:1.6.25
+[INFO] 2025-11-27 12:48:12 Aws::Config::AWSConfigFileProfileConfigLoader [11872] Initializing config loader against fileName C:\Users\drsac\\.aws\config and using profilePrefix = 1
+[INFO] 2025-11-27 12:48:12 Aws::Config::AWSConfigFileProfileConfigLoader [11872] Unable to open config file C:\Users\drsac\\.aws\config for reading.
+[INFO] 2025-11-27 12:48:12 Aws::Config::AWSProfileConfigLoader [11872] Failed to reload configuration.
+[FATAL] 2025-11-27 12:48:12 AppLogicManager [11872] <<< SetLogLevel - info
+[INFO] 2025-11-27 12:48:12 WinHttpConnectionPoolMgr [24360] Attempting to aquire connection for hp-pa.s3.ap-southeast-1.amazonaws.com:443
+[INFO] 2025-11-27 12:48:12 WinHttpConnectionPoolMgr [24360] Connection now available, continuing.
+[INFO] 2025-11-27 12:48:12 TransferManager [24360] Transfer handle ID [769DF0AA-F2B8-4B45-9D7D-E2FF66AC20DD] Updated handle status from [NOT_STARTED] to [IN_PROGRESS].
+[INFO] 2025-11-27 12:48:12 WinHttpConnectionPoolMgr [24360] Attempting to aquire connection for hp-pa.s3.ap-southeast-1.amazonaws.com:443
+[INFO] 2025-11-27 12:48:12 WinHttpConnectionPoolMgr [24360] Connection now available, continuing.
+[INFO] 2025-11-27 12:48:12 TransferManager [24360] Transfer handle ID [769DF0AA-F2B8-4B45-9D7D-E2FF66AC20DD] Updated handle status from [IN_PROGRESS] to [COMPLETED].
+[INFO] 2025-11-27 12:48:12 DownloadManagerAWS [11872]  GetResultAfterDownload - Succeeded to download file: DL_DONE.FLG
+[FATAL] 2025-11-27 12:48:12 AppLogicManager [11872] >>> SetLogLevel - Current level is info and level parameter is debug
+[INFO] 2025-11-27 12:48:12 Aws_Init_Cleanup [11872] Initiate AWS SDK for C++ with Version:1.6.25
+[DEBUG] 2025-11-27 12:48:12 FileSystem [11872] Environment value for variable USERPROFILE is C:\Users\drsac
+[INFO] 2025-11-27 12:48:12 Aws::Config::AWSConfigFileProfileConfigLoader [11872] Initializing config loader against fileName C:\Users\drsac\\.aws\config and using profilePrefix = 1
+[INFO] 2025-11-27 12:48:12 Aws::Config::AWSConfigFileProfileConfigLoader [11872] Unable to open config file C:\Users\drsac\\.aws\config for reading.
+[INFO] 2025-11-27 12:48:12 Aws::Config::AWSProfileConfigLoader [11872] Failed to reload configuration.
+[FATAL] 2025-11-27 12:48:12 AppLogicManager [11872] <<< SetLogLevel - debug
+[FATAL] 2025-11-27 12:48:12 DownloadManagerAWS [11872] <<< DownloadObject - 1
+[DEBUG] 2025-11-27 12:48:12 KibanaFlagDownloader [11872]  DownloadSpecifiedFlag - Succeeded to download DL_DONE.FLG
+[INFO] 2025-11-27 12:48:12 KibanaFlagDownloader [11872]  DownloadSpecifiedFlag - Succeeded to remove flag(0000025AAD2F40C0) from local space.
+[INFO] 2025-11-27 12:48:12 PagePrepareUSB [23912]  OnBnClickedBtnNext - Total execution time: 00 hours 38 mins 31 secs
+[INFO] 2025-11-27 12:48:12 PagePrepareUSB [23912]  OnBnClickedBtnNext - All processes to make the recovery drive finished
+[FATAL] 2025-11-27 12:48:12 AppLogicManager [23912] >>> SetExecutionRecoveryEndTime
+[FATAL] 2025-11-27 12:48:12 ExecutionTimeCalculator [23912] >>> SetRecoveryEndTime
+[FATAL] 2025-11-27 12:48:12 ExecutionTimeCalculator [23912] <<< SetRecoveryEndTime
+[FATAL] 2025-11-27 12:48:12 AppLogicManager [23912] <<< SetExecutionRecoveryEndTime
+[INFO] 2025-11-27 12:48:12 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:48:12 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:48:12 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:48:12 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:48:12 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:48:12 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[DEBUG] 2025-11-27 12:48:54 PagePrepareUSB [23912]  OnBnClickedBtnNext - Failed to remove the temp image(C:\Windows\Temp\P17867-D61.ISO) from local space and the error code is 0x32
+[FATAL] 2025-11-27 12:48:54 AppLogicManager [23912] >>> LogExecutionCalculatorInfo
+[FATAL] 2025-11-27 12:48:54 ExecutionTimeCalculator [23912] >>> LogExecutionTimeInfo - Print the information of execution time
+[FATAL] 2025-11-27 12:48:54 ExecutionTimeCalculator [23912] >>> CalculateFormatTime
+[FATAL] 2025-11-27 12:48:54 ExecutionTimeCalculator [23912] <<< CalculateFormatTime
+[FATAL] 2025-11-27 12:48:54 ExecutionTimeCalculator [23912] >>> AddUpDownloadTime
+[FATAL] 2025-11-27 12:48:54 ExecutionTimeCalculator [23912] >>> CalculateMapTimePeriod
+[FATAL] 2025-11-27 12:48:54 ExecutionTimeCalculator [23912] <<< CalculateMapTimePeriod - Total calculating time is 0 00:00:00
+[FATAL] 2025-11-27 12:48:54 ExecutionTimeCalculator [23912] <<< AddUpDownloadTime
+[FATAL] 2025-11-27 12:48:54 ExecutionTimeCalculator [23912] >>> AddUpExtractTime
+[FATAL] 2025-11-27 12:48:54 ExecutionTimeCalculator [23912] >>> CalculateMapTimePeriod
+[INFO] 2025-11-27 12:48:54 ExecutionTimeCalculator [23912]  CalculateMapTimePeriod - This key(P17867-D61.ISO) spends 0 00:24:39
+[INFO] 2025-11-27 12:48:54 ExecutionTimeCalculator [23912]  CalculateMapTimePeriod - This key(P17867-D61.ISO) runs 1 times.
+[FATAL] 2025-11-27 12:48:54 ExecutionTimeCalculator [23912] <<< CalculateMapTimePeriod - Total calculating time is 0 00:24:39
+[FATAL] 2025-11-27 12:48:54 ExecutionTimeCalculator [23912] <<< AddUpExtractTime
+[FATAL] 2025-11-27 12:48:54 ExecutionTimeCalculator [23912] >>> AddUpHashTime
+[FATAL] 2025-11-27 12:48:54 ExecutionTimeCalculator [23912] >>> CalculateMapTimePeriod
+[INFO] 2025-11-27 12:48:54 ExecutionTimeCalculator [23912]  CalculateMapTimePeriod - This key(P17867-D61.ISO) spends 0 00:13:32
+[INFO] 2025-11-27 12:48:54 ExecutionTimeCalculator [23912]  CalculateMapTimePeriod - This key(P17867-D61.ISO) runs 1 times.
+[FATAL] 2025-11-27 12:48:54 ExecutionTimeCalculator [23912] <<< CalculateMapTimePeriod - Total calculating time is 0 00:13:32
+[FATAL] 2025-11-27 12:48:54 ExecutionTimeCalculator [23912] <<< AddUpHashTime
+[FATAL] 2025-11-27 12:48:54 ExecutionTimeCalculator [23912] >>> CalculateRecoveryTime
+[FATAL] 2025-11-27 12:48:54 ExecutionTimeCalculator [23912] <<< CalculateRecoveryTime
+[DEBUG] 2025-11-27 12:48:54 ExecutionTimeCalculator [23912]  LogExecutionTimeInfo - The total format time is 0 00:00:11
+[DEBUG] 2025-11-27 12:48:54 ExecutionTimeCalculator [23912]  LogExecutionTimeInfo - The total download time is 0 00:00:00
+[DEBUG] 2025-11-27 12:48:54 ExecutionTimeCalculator [23912]  LogExecutionTimeInfo - The total extract time is 0 00:24:39
+[DEBUG] 2025-11-27 12:48:54 ExecutionTimeCalculator [23912]  LogExecutionTimeInfo - The total hash time is 0 00:13:32
+[DEBUG] 2025-11-27 12:48:54 ExecutionTimeCalculator [23912]  LogExecutionTimeInfo - The total recovery time is 0 00:38:31
+[FATAL] 2025-11-27 12:48:54 ExecutionTimeCalculator [23912] <<< LogExecutionTimeInfo
+[FATAL] 2025-11-27 12:48:54 AppLogicManager [23912] <<< LogExecutionCalculatorInfo
+[INFO] 2025-11-27 12:48:54 PagePrepareUSB [23912]  OnBnClickedBtnNext - process completed successfully
+[INFO] 2025-11-27 12:48:54 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:48:54 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:48:54 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:48:54 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:48:54 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:48:54 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:48:54 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:48:54 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:48:54 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:48:54 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:48:54 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:48:54 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:49:08 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:49:08 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:49:08 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[INFO] 2025-11-27 12:49:08 Utils [7156]  SetUILayout - Set layout for left to rigt.
+[INFO] 2025-11-27 12:49:08 Utils [23912]  IsHighContrastMode - This is Not high contrast mode.
+[DEBUG] 2025-11-27 12:49:08 Utils [23912]  GetTextScaleFactor - Failed to execute RegQueryValueEx function.
+[DEBUG] 2025-11-27 12:49:08 Utils [23912]  GetTextScaleFactor - The error code is 0 and means that . 
+[FATAL] 2025-11-27 12:49:08 HPSystemInformation [7156] >>> GetSystemInformation
+[DEBUG] 2025-11-27 12:49:08 HPSystemInformation [7156]  GetSystemInformation - Dump SMBIOS Info $HP$
+[DEBUG] 2025-11-27 12:49:08 HPSystemInformation [7156]  GetSystemInformation - Dump SMBIOS Info ABS 70/71 79 7A 7B 7C
+[DEBUG] 2025-11-27 12:49:08 HPSystemInformation [7156]  GetSystemInformation - Dump SMBIOS Info BCU_Y
+[DEBUG] 2025-11-27 12:49:08 HPSystemInformation [7156]  GetSystemInformation - Dump SMBIOS Info OEM Video Flag - F0
+[DEBUG] 2025-11-27 12:49:08 HPSystemInformation [7156]  GetSystemInformation - Feature Byte = 3K6b7K7PaBapaqarawbCbhcbdUdXdpdqfPhwjCm9pJ.B8;BUILDID#23W
+[DEBUG] 2025-11-27 12:49:08 HPSystemInformation [7156]  GetSystemInformation - Dump SMBIOS Info FBYTE#3K6b7K7PaBapaqarawbCbhcbdUdXdpdqfPhwjCm9pJ.B8;BUILDID#23WW
+[DEBUG] 2025-11-27 12:49:08 HPSystemInformation [7156]  GetSystemInformation - Dump SMBIOS Info 8ERT601#SACJ#DACJ;
+[DEBUG] 2025-11-27 12:49:08 HPSystemInformation [7156]  GetSystemInformation - Dump SMBIOS Info  
+[DEBUG] 2025-11-27 12:49:08 HPSystemInformation [7156]  GetSystemInformation - Dump SMBIOS Info  
+[DEBUG] 2025-11-27 12:49:08 HPSystemInformation [7156]  GetSystemInformation - Dump SMBIOS Info  
+[DEBUG] 2025-11-27 12:49:08 HPSystemInformation [7156]  GetSystemInformation - Dump SMBIOS Info  
+[DEBUG] 2025-11-27 12:49:08 HPSystemInformation [7156]  GetSystemInformation - Dump SMBIOS Info  
+[DEBUG] 2025-11-27 12:49:08 HPSystemInformation [7156]  GetSystemInformation - Dump SMBIOS Info  
+[DEBUG] 2025-11-27 12:49:08 HPSystemInformation [7156]  GetSystemInformation - Dump SMBIOS Info  
+[FATAL] 2025-11-27 12:49:08 HPSystemInformation [7156] >>> ParseFeatureByte
+[FATAL] 2025-11-27 12:49:08 HPSystemInformation [7156] <<< ParseFeatureByte
+[FATAL] 2025-11-27 12:49:08 HPSystemInformation [7156] >>> LogSystemInformation
+[DEBUG] 2025-11-27 12:49:08 HPSystemInformation [7156]  LogSystemInformation - Manufacturer = HP
+[DEBUG] 2025-11-27 12:49:08 HPSystemInformation [7156]  LogSystemInformation - ProductName = HP Laptop 15s-ey2xxx
+[DEBUG] 2025-11-27 12:49:08 HPSystemInformation [7156]  LogSystemInformation - Version =  
+[DEBUG] 2025-11-27 12:49:08 HPSystemInformation [7156]  LogSystemInformation - SerialNumber = ** masked **
+[DEBUG] 2025-11-27 12:49:08 HPSystemInformation [7156]  LogSystemInformation - UUID = ** masked **
+[DEBUG] 2025-11-27 12:49:08 HPSystemInformation [7156]  LogSystemInformation - WakeupType = 06
+[DEBUG] 2025-11-27 12:49:08 HPSystemInformation [7156]  LogSystemInformation - SkuNumber = 8H969PA#ACJ
+[DEBUG] 2025-11-27 12:49:08 HPSystemInformation [7156]  LogSystemInformation - Family = 103C_5335KV HP Notebook
+[DEBUG] 2025-11-27 12:49:08 HPSystemInformation [7156]  LogSystemInformation - FeatureByte = 3K6b7K7PaBapaqarawbCbhcbdUdXdpdqfPhwjCm9pJ.B8;BUILDID#23W
+[DEBUG] 2025-11-27 12:49:08 HPSystemInformation [7156]  LogSystemInformation - BuildID = 23WWFBYTE#3
+[DEBUG] 2025-11-27 12:49:08 HPSystemInformation [7156]  LogSystemInformation - HPCode = ACJ
+[FATAL] 2025-11-27 12:49:08 HPSystemInformation [7156] >>> LogOsInformation
+[DEBUG] 2025-11-27 12:49:08 HPSystemInformation [7156]  LogOsInformation - OS Family = OS_WINDOWS10
+[DEBUG] 2025-11-27 12:49:08 HPSystemInformation [7156]  LogOsInformation - OS Edition = VOS_SL
+[DEBUG] 2025-11-27 12:49:08 HPSystemInformation [7156]  LogOsInformation - OS Downgrade = DPK_W10
+[FATAL] 2025-11-27 12:49:08 HPSystemInformation [7156] <<< LogOsInformation
+[FATAL] 2025-11-27 12:49:08 HPSystemInformation [7156] <<< LogSystemInformation
+[FATAL] 2025-11-27 12:49:08 HPSystemInformation [7156] <<< GetSystemInformation
+[DEBUG] 2025-11-27 12:49:08 Utils [7156]  GetDesktopPath - C:\Users\drsac\OneDrive\Desktop
+[DEBUG] 2025-11-27 12:49:08 IntegrateLogManager [7156]  MergeLog - Make the memory buffer of log into the local log files.
+[FATAL] 2025-11-27 12:49:08 AppLogicManager [7156] >>> SetLogLevel - Current level is debug and level parameter is trace
+[INFO] 2025-11-27 12:49:08 Aws_Init_Cleanup [7156] Initiate AWS SDK for C++ with Version:1.6.25
+[TRACE] 2025-11-27 12:49:08 FileSystem [7156] Checking USERPROFILE for the home directory.
+[DEBUG] 2025-11-27 12:49:08 FileSystem [7156] Environment value for variable USERPROFILE is C:\Users\drsac
+[INFO] 2025-11-27 12:49:08 Aws::Config::AWSConfigFileProfileConfigLoader [7156] Initializing config loader against fileName C:\Users\drsac\\.aws\config and using profilePrefix = 1
+[INFO] 2025-11-27 12:49:08 Aws::Config::AWSConfigFileProfileConfigLoader [7156] Unable to open config file C:\Users\drsac\\.aws\config for reading.
+[INFO] 2025-11-27 12:49:08 Aws::Config::AWSProfileConfigLoader [7156] Failed to reload configuration.
+[FATAL] 2025-11-27 12:49:08 AppLogicManager [7156] <<< SetLogLevel - trace
+[DEBUG] 2025-11-27 12:49:08 IntegrateLogManager [7156]  ListMergedLog - Succeeded to execute FindFile function by C:\ProgramData\HP\HP Cloud Recovery Tool\*.log.
+[DEBUG] 2025-11-27 12:49:08 IntegrateLogManager [7156]  ListMergedLog - Add the file(5CD3393TF9_HPcloudrecovery_2025-11-27-12.log) into vector for candidate of merging logs.
+[DEBUG] 2025-11-27 12:49:08 IntegrateLogManager [7156]  ListMergedLog - No more file can be looped.
+[INFO] 2025-11-27 12:49:08 IntegrateLogManager [7156]  MergeLog - Create the log file(C:\Users\drsac\OneDrive\Desktop\2025-11-27_12-06-20_HPcloudrecovery_5CD3393TF9_4C7580C0-324A-45B5-BCA0-FFDC6F10915A.log)
+[DEBUG] 2025-11-27 12:49:08 IntegrateLogManager [7156]  MergeLog - Make the memory buffer of log into the local log files.
+[FATAL] 2025-11-27 12:49:08 AppLogicManager [7156] >>> SetLogLevel - Current level is trace and level parameter is debug

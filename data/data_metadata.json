@@ -1,0 +1,11 @@
+{
+  "total_examples": 200,
+  "seed": 42,
+  "generation_time": "2026-02-15T13:26:47.254914",
+  "category_counts": {
+    "portal_it": 1,
+    "hostel_accommodation": 4
+  },
+  "urgent_exam_count": 15,
+  "schema_version": "1.0"
+}

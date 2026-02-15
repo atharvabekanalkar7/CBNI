@@ -1,0 +1,68 @@
+DATA ANONYMIZATION AND SYNTHETIC DATA NOTE
+==========================================
+
+This document describes the data generation process, anonymization practices, and safety measures for the Campus Bureaucracy Navigation Intelligence (CBNI) dataset.
+
+GENERATION METHOD
+-----------------
+- Dataset generated programmatically using Python scripts
+- Seed: 42 (for reproducibility)
+- Generation date: See data_metadata.json
+- Total examples: 200
+
+ANONYMIZATION PRACTICES
+------------------------
+1. NO REAL PERSONALLY IDENTIFYING INFORMATION (PII)
+   - All names are synthetic or use placeholders (e.g., <<PERSON_X>>)
+   - No real student IDs, phone numbers, or addresses
+   - All contact information is clearly synthetic
+
+2. GENERIC INSTITUTION NAMES
+   - Uses generic placeholders: "Campus", "IIT-CAMPUS", "Campus Main Gate"
+   - No references to real universities or institutions
+   - Generic role names: "Dean of Academics", "Student Affairs Clerk"
+
+3. SYNTHETIC CONTACT INFORMATION
+   - Email addresses use patterns like "campus@college.edu" (marked as SYNTHETIC_CONTACT)
+   - Phone numbers are not included in the dataset
+   - Addresses use generic campus locations
+
+4. DATA VARIATION
+   - Issues span multiple categories (administrative, academic, IT, financial, hostel)
+   - Varying urgency levels, team sizes, and timeframes
+   - Edge cases included (single developer, zero budget, urgent scenarios)
+
+SAFETY CHECKS APPLIED
+---------------------
+1. Phone number detection: Scans for 10-digit sequences
+2. Email validation: Ensures emails are synthetic patterns
+3. Real name detection: Basic heuristic for common real names
+4. University name detection: Flags known real university names
+5. Anonymization marker verification: Checks for proper placeholders
+
+NOTE ON FALSE POSITIVES
+-----------------------
+The safety check may flag substrings like "mit" in words such as "permit", "submit", "admit". These are false positives and do not indicate actual references to real institutions.
+
+DATA PROVENANCE
+---------------
+- Source: Programmatically generated synthetic data
+- Template-based generation with randomized attributes
+- No real student records or actual campus data used
+- All examples are fictional scenarios
+
+LICENSE
+-------
+The dataset is provided under CC-BY-NC (Creative Commons Attribution-NonCommercial) license. See LICENSE file for model code license (MIT).
+
+USAGE RESTRICTIONS
+------------------
+- This dataset is for research and demonstration purposes only
+- Do not use for training models that will process real student data without additional safety measures
+- Always validate outputs before using in production systems
+- Consider additional privacy-preserving techniques for production use
+
+CONTACT
+-------
+For questions about data generation or anonymization practices, refer to the project documentation.
+

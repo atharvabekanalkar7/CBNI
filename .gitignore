@@ -1,21 +1,33 @@
+# Python
 venv/
 __pycache__/
 *.pyc
 
+# Logs
+logs/
+*.log
+
+# Node
 node_modules/
 frontend-react/node_modules/
 
-*.log
+# Models and checkpoints
+models/
+workflow_model/
+grounded_model/
+checkpoint-*/
+*/checkpoint-*
 
-models/checkpoint-*
-models/final/
-
-*.pt
-*.bin
-*.safetensors
-
-Desktop/
-*.pdf
-*.lnk
-
+# Huggingface cache
 .cache/
+.huggingface/
+
+# Large ML artifacts
+*.bin
+*.pt
+*.safetensors
+*.ckpt
+
+# OS
+.DS_Store
+Thumbs.db
